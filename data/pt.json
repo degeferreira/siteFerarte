@@ -53,5 +53,6 @@
   "previous": "Fotografia anterior",
   "next": "Próxima fotografia",
   "darkMode": "Modo escuro",
-  "mediaKit": "Kit de mídia"
+  "mediaKit": "Kit de mídia",
+  "emailLabel": "Email"
 }

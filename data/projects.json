@@ -2,48 +2,57 @@
   {
     "category": {
       "pt": "Mobiliário",
-      "en": "Furniture"
+      "en": "Furniture",
+      "fr": "Mobilier"
     },
     "image": "",
     "alt": {
       "pt": "",
-      "en": ""
+      "en": "",
+      "fr": ""
     },
     "caption": {
       "pt": "",
-      "en": ""
+      "en": "",
+      "fr": ""
     },
     "credit": ""
   },
   {
     "category": {
       "pt": "Escadas",
-      "en": "Stairs"
+      "en": "Stairs",
+      "fr": "Escaliers"
     },
     "image": "",
     "alt": {
       "pt": "",
-      "en": ""
+      "en": "",
+      "fr": ""
     },
     "caption": {
       "pt": "",
-      "en": ""
+      "en": "",
+      "fr": ""
     },
     "credit": ""
   },
   {
     "category": {
       "pt": "Esquadrias",
-      "en": "Doors & windows"
+      "en": "Doors & windows",
+      "fr": "Portes et fenêtres"
     },
     "image": "",
     "alt": {
       "pt": "",
-      "en": ""
+      "en": "",
+      "fr": ""
     },
     "caption": {
       "pt": "",
-      "en": ""
+      "en": "",
+      "fr": ""
     },
     "credit": ""
   }

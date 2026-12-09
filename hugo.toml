@@ -18,3 +18,8 @@ disableKinds = ['taxonomy', 'term', 'RSS']
   languageName = 'English'
   weight = 2
   contentDir = 'content/en'
+[languages.fr]
+  languageCode = 'fr'
+  languageName = 'Français'
+  weight = 3
+  contentDir = 'content/fr'

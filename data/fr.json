@@ -1,0 +1,58 @@
+{
+  "preview": "Version en préparation · Le portfolio et les coordonnées seront bientôt disponibles.",
+  "skip": "Aller au contenu",
+  "nav": [
+    "Réalisations",
+    "Savoir-faire",
+    "Histoire",
+    "Notre équipe",
+    "Contact"
+  ],
+  "menu": "Menu",
+  "close": "Fermer",
+  "eyebrow": "DEPUIS 1988 / ITAIPAVA",
+  "headline": "Le souci<br>du détail.",
+  "intro": "Charpente et menuiserie sur mesure. Expérience, engagement et sens des responsabilités dans la réalisation de chaque projet.",
+  "cta": "Découvrir nos réalisations",
+  "scroll": "BOIS. FORME. SAVOIR-FAIRE.",
+  "workTitle": "Nos réalisations<br>parlent d’elles-mêmes.",
+  "workIntro": "Du mobilier et des solutions en bois qui respectent la conception architecturale, du dessin au moindre détail.",
+  "pending": "Sélection de réalisations en préparation",
+  "photo": "Emplacement réservé à une photographie de réalisation.",
+  "workNote": "Nous préparons notre sélection de projets. Photographies, détails de réalisation et crédits seront présentés ici.",
+  "craftTitle": "Du dessin<br>à la réalisation.",
+  "craftIntro": "Nous collaborons avec des architectes, des designers et des entreprises de construction pour réaliser des projets sur mesure. Le savoir-faire technique rencontre le sens des formes.",
+  "craftItems": [
+    [
+      "Mobilier",
+      "Des pièces et des aménagements sur mesure, en dialogue avec l’architecture."
+    ],
+    [
+      "Escaliers, portes et fenêtres",
+      "Des solutions en bois qui relient les espaces et encadrent les ouvertures."
+    ],
+    [
+      "Parquets et structures",
+      "Des travaux de charpente et de menuiserie pour les sols, les toitures et les structures en bois."
+    ]
+  ],
+  "historyTitle": "Ancrés à Itaipava.<br>Depuis 1988.",
+  "history": "Ferarte est née à Itaipava en 1988, de l’amitié, de l’affection entre les frères Ferreira et d’une passion commune pour l’art de travailler le bois. Son nom associe Ferreira à Duarte, le nom de leur ami et associé aujourd’hui disparu, dont la mémoire demeure dans la marque. Cette histoire se poursuit à travers le savoir-faire et le soin apporté à chaque projet.",
+  "historySmall": "ITAIPAVA / RÉGION MONTAGNEUSE / RIO DE JANEIRO",
+  "founderTitle": "Les visages<br>de Ferarte.",
+  "founderIntro": "Les frères Ferreira et leur engagement dans le travail du bois.",
+  "portrait": "Portrait à venir",
+  "bio": "Biographie à venir.",
+  "founder": "ÉQUIPE FERARTE",
+  "contactTitle": "Votre prochain projet<br>commence par un échange.",
+  "contactIntro": "Charpente et menuiserie sur mesure dans la région montagneuse et la ville de Rio de Janeiro.",
+  "soon": "Bientôt disponible",
+  "footer": "Charpente et menuiserie · Depuis 1988",
+  "reserved": "Tous droits réservés.",
+  "enlarge": "Agrandir la photographie",
+  "previous": "Photographie précédente",
+  "next": "Photographie suivante",
+  "darkMode": "Mode sombre",
+  "mediaKit": "Kit média",
+  "emailLabel": "E-mail"
+}

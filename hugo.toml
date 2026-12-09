@@ -7,8 +7,15 @@ disableKinds = ['taxonomy', 'term', 'RSS']
 [params]
   preview = true
   searchIndexable = true
-  instagram = ''
-  whatsapp = ''
+  instagram = 'https://www.instagram.com/carpintaria.ferarte/'
+  whatsapp = '5524988397670'
+  whatsappCarlos = '5524988525138'
+  instagramHandle = '@carpintaria.ferarte'
+  streetAddress = 'Estrada União e Indústria, 13323'
+  addressLocality = 'Petrópolis'
+  addressRegion = 'RJ'
+  postalCode = '25740-360'
+  addressCountry = 'BR'
   email = ''
 [languages.pt]
   languageCode = 'pt-BR'

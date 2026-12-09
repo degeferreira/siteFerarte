@@ -74,6 +74,6 @@ O kit está em `static/media-kit/`, com ZIP, SVGs, PNGs e guia de uso. As assina
 
 ## Cartões de visita
 
-`output/pdf/Ferarte_Cartoes_A4.pdf` contém duas folhas A4 de frente única: Carlos Augusto Ferreira e Luiz Cláudio "Dedeco" Ferreira, com oito cartões de 90 × 50 mm em cada folha. O modelo tem campos de WhatsApp e email a preencher, sangria de 3 mm e marcas de corte. Imprimir em 100% / tamanho real, sem ajustar à página.
+`output/pdf/Ferarte_Cartoes_A4.pdf` contém duas folhas A4 de frente única: Carlos Augusto Ferreira e Luiz Cláudio "Dedeco" Ferreira, com oito cartões de 90 × 50 mm em cada folha. O modelo contém apenas nome, site, campo para o Instagram e QR de WhatsApp, com sangria de 3 mm e marcas de corte. Os QR codes de Dedeco e Carlos Augusto e o Instagram estão configurados. Os dados dos cartões ficam em `data/business-cards.json`: WhatsApp no formato DDI + DDD + celular, somente dígitos, e Instagram sem `@`. Imprimir em 100% / tamanho real, sem ajustar à página.
 
 O gerador `scripts/build-business-cards.py` usa ReportLab, pypdf e as bibliotecas do sistema librsvg/Cairo, além das fontes Lato. Os arquivos intermediários são gravados em `tmp/pdfs/`, ignorado pelo Git.

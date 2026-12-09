@@ -4,7 +4,7 @@ O site prioriza Itaipava e Petrópolis, mantendo o atendimento na cidade do Rio 
 
 `params.searchIndexable = true` libera a indexação independentemente de `params.preview`, que controla apenas o aviso visual. Para uma prévia privada de busca, use `searchIndexable = false`. A configuração antiga vinculava o noindex ao aviso; agora são independentes.
 
-O JSON-LD descreve Organization, WebSite, WebPage e os serviços com área de atendimento. A empresa tem um identificador comum nos três idiomas. Não foram incluídos endereço, horário, telefone, avaliações ou um perfil comercial não confirmados. A marcação LocalBusiness voltada aos resultados locais do Google deve ser avaliada quando houver endereço comercial publicável e demais dados reais. Instagram e email entram na marcação quando preenchidos na configuração.
+O JSON-LD descreve Organization, WebSite, WebPage e os serviços com área de atendimento. A empresa tem um identificador comum nos três idiomas. Endereço, Instagram e dois WhatsApps foram informados pelo responsável e publicados. A marcação agora identifica HomeAndConstructionBusiness (subtipo de LocalBusiness), PostalAddress e contatos por responsável. Horários e avaliações continuam ausentes, pois não foram informados.
 
 ## Sitemap e GitHub Pages
 
@@ -14,7 +14,7 @@ O arquivo gerado em `/siteFerarte/robots.txt` permite rastreamento e referencia 
 
 ## Próximos dados que mais ajudam a captar projetos
 
-- Preencher contatos comerciais confirmados e o Instagram na configuração; hoje ainda aparecem como em breve.
+- Manter endereço, WhatsApps e Instagram atualizados na configuração. Email só será exibido quando informado.
 - Publicar fotografias reais com descrição do serviço, localidade autorizada e crédito. Preencher alt e legenda em pt/en/fr em `data/projects.json`; não expor endereços de clientes.
 - Preencher retratos e biografias dos irmãos.
 - Criar ou revisar o Perfil da Empresa no Google com dados reais e consistentes, respeitando as regras para empresas que atendem na região e eventual endereço não aberto ao público.

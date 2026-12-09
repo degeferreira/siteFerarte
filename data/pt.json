@@ -1,5 +1,5 @@
 {
-  "preview": "Versão em preparação · Portfólio e contatos serão atualizados em breve.",
+  "preview": "Versão em preparação · Portfólio será atualizado em breve.",
   "skip": "Ir para o conteúdo",
   "nav": [
     "Trabalhos",
@@ -56,5 +56,9 @@
   "mediaKit": "Kit de mídia",
   "emailLabel": "Email",
   "areaTitle": "Marcenaria e carpintaria em Itaipava e Petrópolis",
-  "areaText": "Nascida em Itaipava em 1988, a Ferarte realiza mobiliário, escadas, esquadrias, assoalhos e estruturas em madeira sob medida. Atua em Itaipava e Petrópolis e mantém o atendimento a projetos na cidade do Rio de Janeiro, em colaboração com arquitetos, designers e construtoras."
+  "areaText": "Nascida em Itaipava em 1988, a Ferarte realiza mobiliário, escadas, esquadrias, assoalhos e estruturas em madeira sob medida. Atua em Itaipava e Petrópolis e mantém o atendimento a projetos na cidade do Rio de Janeiro, em colaboração com arquitetos, designers e construtoras.",
+  "addressLabel": "Endereço",
+  "countryLabel": "Brasil",
+  "whatsappDedeco": "Falar com Dedeco",
+  "whatsappCarlos": "Falar com Carlos Augusto"
 }

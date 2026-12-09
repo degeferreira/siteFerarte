@@ -1,5 +1,5 @@
 {
-  "preview": "Version en préparation · Le portfolio et les coordonnées seront bientôt disponibles.",
+  "preview": "Version en préparation · Le portfolio sera bientôt disponible.",
   "skip": "Aller au contenu",
   "nav": [
     "Réalisations",
@@ -56,5 +56,9 @@
   "mediaKit": "Kit média",
   "emailLabel": "E-mail",
   "areaTitle": "Charpente et menuiserie à Itaipava et Petrópolis",
-  "areaText": "Fondée à Itaipava en 1988, Ferarte réalise du mobilier, des escaliers, des portes et fenêtres, des parquets et des structures en bois sur mesure. Nous intervenons à Itaipava et Petrópolis, ainsi que dans la ville de Rio de Janeiro, en collaboration avec des architectes, des designers et des entreprises de construction."
+  "areaText": "Fondée à Itaipava en 1988, Ferarte réalise du mobilier, des escaliers, des portes et fenêtres, des parquets et des structures en bois sur mesure. Nous intervenons à Itaipava et Petrópolis, ainsi que dans la ville de Rio de Janeiro, en collaboration avec des architectes, des designers et des entreprises de construction.",
+  "addressLabel": "Adresse",
+  "countryLabel": "Brésil",
+  "whatsappDedeco": "Contacter Dedeco",
+  "whatsappCarlos": "Contacter Carlos Augusto"
 }

@@ -1,5 +1,5 @@
 {
-  "preview": "Preview version · Portfolio and contact details coming soon.",
+  "preview": "Preview version · Portfolio coming soon.",
   "skip": "Skip to content",
   "nav": [
     "Work",
@@ -56,5 +56,9 @@
   "mediaKit": "Media kit",
   "emailLabel": "Email",
   "areaTitle": "Carpentry and joinery in Itaipava and Petrópolis",
-  "areaText": "Founded in Itaipava in 1988, Ferarte creates bespoke furniture, stairs, doors, windows, flooring and timber structures. We work in Itaipava and Petrópolis, and continue to serve projects in the city of Rio de Janeiro, collaborating with architects, designers and builders."
+  "areaText": "Founded in Itaipava in 1988, Ferarte creates bespoke furniture, stairs, doors, windows, flooring and timber structures. We work in Itaipava and Petrópolis, and continue to serve projects in the city of Rio de Janeiro, collaborating with architects, designers and builders.",
+  "addressLabel": "Address",
+  "countryLabel": "Brazil",
+  "whatsappDedeco": "Chat with Dedeco",
+  "whatsappCarlos": "Chat with Carlos Augusto"
 }

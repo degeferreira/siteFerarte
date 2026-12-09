@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="{{ "css/main.css" | relURL }}"><script src="{{ "js/main.js" | relURL }}" defer></script>
 </head><body><a class="skip" href="#main">{{ $t.skip }}</a>
 {{ if site.Params.preview }}<aside class="preview">{{ $t.preview }}</aside>{{ end }}
-<header class="header"><a class="brand" href="{{ .RelPermalink }}" aria-label="Ferarte"><picture><source media="(max-width: 600px)" srcset="{{ "images/ferarte-symbol.svg" | relURL }}"><img src="{{ "images/ferarte-logo.svg" | relURL }}" alt="Ferarte — Carpintaria & Marcenaria" width="676" height="206"></picture></a>
+<header class="header"><a class="brand" href="{{ .RelPermalink }}" aria-label="Ferarte"><img class="logo-ivory" src="{{ "images/ferarte-logo.svg" | relURL }}" alt="Ferarte — Carpintaria & Marcenaria" width="676" height="206"><img class="logo-mata" src="{{ "images/ferarte-logo-mata.svg" | relURL }}" alt="Ferarte — Carpintaria & Marcenaria" width="676" height="206"></a>
 <button class="menu-toggle" aria-controls="navigation" aria-expanded="false">{{ $t.menu }}</button>
 <nav id="navigation" aria-label="{{ $t.menu }}">{{ range $i, $id := slice "work" "craft" "history" "founders" "contact" }}<a href="#{{ $id }}">{{ index $t.nav $i }}</a>{{ end }}
 <button class="theme-toggle" type="button" aria-pressed="false">{{ $t.darkMode }}</button>

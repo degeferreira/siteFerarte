@@ -19,3 +19,13 @@ html[data-theme="dark"] .skip{background:var(--ivory);color:var(--mata)}
 .theme-toggle:hover{border-color:var(--ivory)}
 @media(min-width:1051px) and (max-width:1250px){.header{gap:18px}.header nav{gap:14px}.brand{width:365px}.languages{padding-left:12px}}
 @media(max-width:1250px){.header{flex-wrap:wrap}.menu-toggle{display:block;background:none;border:1px solid #829086;color:inherit;padding:8px 12px;font-size:.875rem}.header nav{display:none;width:100%;padding-block:20px}.header nav.open{display:flex;flex-wrap:wrap;gap:22px}}
+
+/* Keep the complete outlined wordmark visible at every screen size. */
+.brand .logo-mata{display:none}
+html[data-theme="dark"] .header{background:var(--ivory);color:var(--mata);border-bottom-color:var(--linen)}
+html[data-theme="dark"] .header .logo-ivory{display:none}
+html[data-theme="dark"] .header .logo-mata{display:block}
+html[data-theme="dark"] .header .theme-toggle{color:var(--ivory);background:var(--mata);border-color:var(--mata)}
+html[data-theme="dark"] .header .menu-toggle{color:var(--mata);border-color:var(--moss)}
+html[data-theme="dark"] .header .languages{border-left-color:var(--moss)}
+@media(max-width:600px){.brand{width:min(370px,100%);max-width:100%;padding:0}.brand img{width:100%;height:auto;aspect-ratio:auto}.menu-toggle{margin-left:auto}}

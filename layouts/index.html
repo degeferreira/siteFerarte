@@ -1,7 +1,7 @@
 {{ $t := index site.Data site.Language.Lang }}
 <!doctype html><html lang="{{ site.Language.LanguageCode }}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ferarte — {{ if eq site.Language.Lang "pt" }}A precisão do ofício{{ else }}Bespoke carpentry & joinery{{ end }}</title>
+<title>Ferarte — {{ replace $t.headline "<br>" " " | plainify }}</title>
 <meta name="description" content="{{ .Description }}">{{ if site.Params.preview }}<meta name="robots" content="noindex, nofollow">{{ end }}
 <link rel="canonical" href="{{ .Permalink }}">{{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ .Permalink }}">{{ end }}
 <link rel="icon" href="{{ "images/favicon.svg" | relURL }}" type="image/svg+xml">

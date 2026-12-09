@@ -92,7 +92,7 @@ for scheme,fg,bg in [('escuro',COLORS['marfim'],COLORS['mata']),('claro',COLORS[
             width=w*.8;logo_h=width*103/338
             cy=h*.44 if name in ('story','post-vertical') else h*.45
             place(r,'assinatura',fg,(w-width)/2,cy-logo_h/2,width)
-            outlined_text(r,'A precisão do ofício.',fg,w/2,cy+logo_h/2+75,38 if w==1080 else 36)
+            outlined_text(r,'Cuidado em cada detalhe.',fg,w/2,cy+logo_h/2+75,38 if w==1080 else 36)
         svg=OUT/'social'/f'ferarte-{name}-{scheme}-{w}x{h}.svg';save(r,svg)
         png=svg.with_suffix('.png');raster(svg,png)
         manifest.append({'name':name,'scheme':scheme,'width':w,'height':h,'svg':str(svg.relative_to(OUT)),'png':str(png.relative_to(OUT))})

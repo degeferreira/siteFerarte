@@ -23,7 +23,7 @@ O resultado fica em `public/`, ignorado pelo Git.
 - `data/pt.json` e `data/en.json`: textos de cada idioma.
 - `content/pt/_index.md` e `content/en/_index.md`: descrição para mecanismos de busca.
 - `data/projects.json`: trabalhos, fotografias, legendas, textos alternativos traduzidos e créditos.
-- `data/founders.json`: foto e biografia de Luiz Cláudio Ferreira e Carlos Augusto Ferreira, em `pt` e `en`.
+- `data/founders.json`: foto e biografia de Luiz Cláudio "Dedeco" Ferreira e Carlos Augusto Ferreira, em `pt` e `en`.
 - `hugo.toml`: contatos, idiomas, endereço e modo de prévia.
 
 Fotografias devem ser próprias ou autorizadas. Coloque os arquivos em `static/images/`, preferindo WebP otimizado. Preencha o campo `image` com `images/nome-do-arquivo.webp`, sem `/` inicial. O caminho funciona também no subdiretório do Pages. Não inclua imagens conceituais como trabalhos reais.
@@ -71,3 +71,9 @@ O botão “Modo escuro” / “Dark mode” alterna as versões clara e escura.
 ## Kit de mídia
 
 O kit está em `static/media-kit/`, com ZIP, SVGs, PNGs e guia de uso. As assinaturas preservam os caminhos e proporções do manual. Para regenerar os arquivos, execute `python3 scripts/build-media-kit.py` (requer as bibliotecas do sistema librsvg e Cairo, FontTools e as fontes Lato instaladas). O guia especifica tamanhos, aplicação sobre fundos e área de proteção.
+
+## Cartões de visita
+
+`output/pdf/Ferarte_Cartoes_A4.pdf` contém duas folhas A4 de frente única: Carlos Augusto Ferreira e Luiz Cláudio "Dedeco" Ferreira, com oito cartões de 90 × 50 mm em cada folha. O modelo tem campos de WhatsApp e email a preencher, sangria de 3 mm e marcas de corte. Imprimir em 100% / tamanho real, sem ajustar à página.
+
+O gerador `scripts/build-business-cards.py` usa ReportLab, pypdf e as bibliotecas do sistema librsvg/Cairo, além das fontes Lato. Os arquivos intermediários são gravados em `tmp/pdfs/`, ignorado pelo Git.

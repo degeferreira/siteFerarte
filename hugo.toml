@@ -2,9 +2,11 @@ baseURL = 'https://degeferreira.github.io/siteFerarte/'
 title = 'Ferarte — Carpintaria & Marcenaria'
 defaultContentLanguage = 'pt'
 defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
 disableKinds = ['taxonomy', 'term', 'RSS']
 [params]
   preview = true
+  searchIndexable = true
   instagram = ''
   whatsapp = ''
   email = ''

@@ -29,3 +29,5 @@ html[data-theme="dark"] .header .theme-toggle{color:var(--ivory);background:var(
 html[data-theme="dark"] .header .menu-toggle{color:var(--mata);border-color:var(--moss)}
 html[data-theme="dark"] .header .languages{border-left-color:var(--moss)}
 @media(max-width:600px){.brand{width:min(370px,100%);max-width:100%;padding:0}.brand img{width:100%;height:auto;aspect-ratio:auto}.menu-toggle{margin-left:auto}}
+
+.service-area{padding-block:65px;border-top:1px solid var(--rule)}.service-area h2{font-size:clamp(1.75rem,3vw,2.6rem);max-width:27ch}.service-area p{margin-top:25px;max-width:75ch}

@@ -1,0 +1,36 @@
+{{ $t := index site.Data site.Language.Lang }}
+{{ $locales := dict "pt" "pt_BR" "en" "en_US" "fr" "fr_FR" }}
+{{ $home := site.Sites.First.Home.Permalink }}
+{{ $image := "media-kit/social/ferarte-compartilhamento-claro-1200x630.png" | absURL }}
+<title>{{ .Title }}</title>
+<meta name="description" content="{{ .Description }}">
+{{ if site.Params.searchIndexable }}<meta name="robots" content="index, follow, max-image-preview:large">{{ else }}<meta name="robots" content="noindex, follow">{{ end }}
+<link rel="sitemap" type="application/xml" href="{{ "sitemap.xml" | absURL }}">
+<link rel="canonical" href="{{ .Permalink }}">
+{{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ .Permalink }}">{{ end }}
+<link rel="alternate" hreflang="x-default" href="{{ $home }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ferarte">
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:description" content="{{ .Description }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:locale" content="{{ index $locales site.Language.Lang }}">
+{{ range .AllTranslations }}{{ if ne .Language.Lang site.Language.Lang }}<meta property="og:locale:alternate" content="{{ index $locales .Language.Lang }}">{{ end }}{{ end }}
+<meta property="og:image" content="{{ $image }}">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ferarte — Carpintaria & Marcenaria">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ .Title }}"><meta name="twitter:description" content="{{ .Description }}">
+<meta name="twitter:image" content="{{ $image }}"><meta name="twitter:image:alt" content="Ferarte — Carpintaria & Marcenaria">
+{{ $orgID := printf "%s#organization" $home }}
+{{ $areas := slice (dict "@type" "Place" "name" "Itaipava, Petrópolis, RJ, Brasil") (dict "@type" "City" "name" "Petrópolis, RJ, Brasil") (dict "@type" "City" "name" "Rio de Janeiro, RJ, Brasil") }}
+{{ $org := dict "@type" "Organization" "@id" $orgID "name" "Ferarte" "url" $home "logo" ("media-kit/png/ferarte-assinatura-mata.png" | absURL) "foundingDate" "1988" "foundingLocation" (dict "@type" "Place" "name" "Itaipava, Petrópolis, RJ, Brasil") "description" $t.areaText "areaServed" $areas }}
+{{ with site.Params.instagram }}{{ $org = merge $org (dict "sameAs" (slice .)) }}{{ end }}
+{{ with site.Params.email }}{{ $org = merge $org (dict "email" .) }}{{ end }}
+{{ $services := slice }}
+{{ range $i, $item := $t.craftItems }}
+{{ $services = $services | append (dict "@type" "Service" "@id" (printf "%s#service-%d" $.Permalink $i) "name" (index $item 0) "description" (index $item 1) "provider" (dict "@id" $orgID) "areaServed" $areas "url" (printf "%s#craft" $.Permalink)) }}
+{{ end }}
+{{ $web := dict "@type" "WebSite" "@id" (printf "%s#website" $home) "url" $home "name" "Ferarte" "publisher" (dict "@id" $orgID) "inLanguage" (slice "pt-BR" "en" "fr") }}
+{{ $page := dict "@type" "WebPage" "@id" (printf "%s#webpage" .Permalink) "url" .Permalink "name" .Title "description" .Description "inLanguage" site.Language.LanguageCode "isPartOf" (dict "@id" (printf "%s#website" $home)) "about" (dict "@id" $orgID) "mainEntity" $services }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" (slice $org $web $page) | jsonify | safeJS }}</script>

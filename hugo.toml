@@ -7,10 +7,10 @@ disableKinds = ['taxonomy', 'term', 'RSS']
 [params]
   preview = true
   searchIndexable = true
-  instagram = 'https://www.instagram.com/carpintaria.ferarte/'
+  instagram = 'https://www.instagram.com/marcenariaferarte/'
   whatsapp = '5524988397670'
   whatsappCarlos = '5524988525138'
-  instagramHandle = '@carpintaria.ferarte'
+  instagramHandle = '@marcenariaferarte'
   streetAddress = 'Estrada União e Indústria, 13323'
   addressLocality = 'Petrópolis'
   addressRegion = 'RJ'

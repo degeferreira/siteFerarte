@@ -27,7 +27,7 @@ text(r,'CARLOS AUGUSTO',540,1115,35,SUPPORT);text(r,'(24) 98852-5138',540,1195,6
 text(r,'ESTRADA UNIÃO E INDÚSTRIA, 13323',1620,1115,34)
 text(r,'Petrópolis · Rio de Janeiro · Brasil',1620,1170,35)
 text(r,'CEP 25740-360',1620,1225,35)
-text(r,'@carpintaria.ferarte',1620,1325,40,SUPPORT)
+text(r,'@marcenariaferarte',1620,1325,40,SUPPORT)
 text(r,'LUIZ CLÁUDIO “DEDECO”',2700,1115,35,SUPPORT);text(r,'(24) 98839-7670',2700,1195,62);text(r,'WhatsApp',2700,1260,32)
 master=OUT/'ferarte-painel-completo.svg';ET.ElementTree(r).write(master,encoding='utf-8',xml_declaration=True)
 # Rasterize all three views independently from one common SVG coordinate system.
@@ -65,7 +65,7 @@ Não publicar o arquivo PREVIA-grid nem o painel completo como um dos três post
 Carlos Augusto: (24) 98852-5138
 Luiz Cláudio “Dedeco”: (24) 98839-7670
 Estrada União e Indústria, 13323, Petrópolis, Rio de Janeiro, Brasil, CEP 25740-360
-Instagram: @carpintaria.ferarte
+Instagram: @marcenariaferarte
 Site planejado: marcenariaferarte.com.br (aguardando registro e ativação)
 
 Legenda sugerida:
@@ -73,7 +73,7 @@ Ferarte — carpintaria e marcenaria sob medida desde 1988.
 Em Itaipava e Petrópolis, com atendimento também à cidade do Rio de Janeiro.
 WhatsApp: Carlos Augusto (24) 98852-5138 | Dedeco (24) 98839-7670.
 Estrada União e Indústria, 13323, Petrópolis — RJ, CEP 25740-360.
-@carpintaria.ferarte
+@marcenariaferarte
 Site: marcenariaferarte.com.br
 
 Texto alternativo: descrever em cada post a parte da assinatura Ferarte e os dados que nele aparecem. As três publicações, lado a lado, formam a marca completa.

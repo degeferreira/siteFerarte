@@ -107,7 +107,7 @@ with file.open('wb')as f:writer.write(f)
 read=PdfReader(file);assert len(read.pages)==2
 for p,name in zip(read.pages,names):
     assert abs(float(p.mediabox.width)-A4[0])<.01 and abs(float(p.mediabox.height)-A4[1])<.01
-    text=p.extract_text();assert text.count(name)==9,(name,text.count(name));assert text.count('@carpintaria.ferarte')==8
+    text=p.extract_text();assert text.count(name)==9,(name,text.count(name));assert text.count('@marcenariaferarte')==8
     assert 'Email:' not in text and 'WhatsApp:' not in text
     assert text.count('marcenariaferarte.com.br')==8
 print(file)

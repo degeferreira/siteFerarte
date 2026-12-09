@@ -1,0 +1,55 @@
+{
+  "preview": "Versão em preparação · Portfólio e contatos serão atualizados em breve.",
+  "skip": "Ir para o conteúdo",
+  "nav": [
+    "Trabalhos",
+    "Ofício",
+    "História",
+    "Fundadores",
+    "Contato"
+  ],
+  "menu": "Menu",
+  "close": "Fechar",
+  "eyebrow": "DESDE 1988 / ITAIPAVA",
+  "headline": "A precisão<br>do ofício.",
+  "intro": "Carpintaria e marcenaria sob medida. Experiência, matéria e sensibilidade na execução de cada projeto.",
+  "cta": "Conheça nosso trabalho",
+  "scroll": "MATÉRIA. FORMA. OFÍCIO.",
+  "workTitle": "O trabalho<br>em primeiro plano.",
+  "workIntro": "Mobiliário e soluções em madeira que respeitam a concepção arquitetônica, do desenho ao detalhe.",
+  "pending": "Seleção de trabalhos em preparação",
+  "photo": "Espaço reservado para fotografia de trabalho realizado.",
+  "workNote": "Estamos organizando nosso acervo. As fotografias, os detalhes de execução e os créditos dos projetos serão apresentados aqui.",
+  "craftTitle": "Entre o desenho<br>e a matéria.",
+  "craftIntro": "Trabalhamos em colaboração com arquitetos, designers e construtoras para materializar projetos sob medida. O domínio do fazer encontra a atenção à forma.",
+  "craftItems": [
+    [
+      "Mobiliário",
+      "Peças e ambientes sob medida, em diálogo com a arquitetura."
+    ],
+    [
+      "Escadas e esquadrias",
+      "Soluções de madeira que conectam espaços e compõem aberturas."
+    ],
+    [
+      "Assoalhos e estruturas",
+      "Carpintaria para pisos, telhados e estruturas em madeira."
+    ]
+  ],
+  "historyTitle": "Raízes em Itaipava.<br>Desde 1988.",
+  "history": "A Ferarte nasceu em Itaipava, na Região Serrana do Rio de Janeiro. Seu nome reúne Ferreira e Duarte e também sugere a arte do fazer. Uma história construída no ofício da carpintaria e da marcenaria, na experiência com a madeira e na relação com cada projeto.",
+  "historySmall": "ITAIPAVA / REGIÃO SERRANA / RIO DE JANEIRO",
+  "founderTitle": "Quem deu início<br>a essa história.",
+  "founderIntro": "Os irmãos fundadores da Ferarte.",
+  "portrait": "Retrato em preparação",
+  "bio": "Biografia em preparação.",
+  "founder": "IRMÃO E FUNDADOR",
+  "contactTitle": "Seu próximo projeto<br>começa com uma conversa.",
+  "contactIntro": "Carpintaria e marcenaria sob medida na Região Serrana e no Rio de Janeiro.",
+  "soon": "Em breve",
+  "footer": "Carpintaria & Marcenaria · Desde 1988",
+  "reserved": "Todos os direitos reservados.",
+  "enlarge": "Ampliar fotografia",
+  "previous": "Fotografia anterior",
+  "next": "Próxima fotografia"
+}

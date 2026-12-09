@@ -1,0 +1,50 @@
+[
+  {
+    "category": {
+      "pt": "Mobiliário",
+      "en": "Furniture"
+    },
+    "image": "",
+    "alt": {
+      "pt": "",
+      "en": ""
+    },
+    "caption": {
+      "pt": "",
+      "en": ""
+    },
+    "credit": ""
+  },
+  {
+    "category": {
+      "pt": "Escadas",
+      "en": "Stairs"
+    },
+    "image": "",
+    "alt": {
+      "pt": "",
+      "en": ""
+    },
+    "caption": {
+      "pt": "",
+      "en": ""
+    },
+    "credit": ""
+  },
+  {
+    "category": {
+      "pt": "Esquadrias",
+      "en": "Doors & windows"
+    },
+    "image": "",
+    "alt": {
+      "pt": "",
+      "en": ""
+    },
+    "caption": {
+      "pt": "",
+      "en": ""
+    },
+    "credit": ""
+  }
+]

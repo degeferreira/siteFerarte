@@ -1,0 +1,55 @@
+{
+  "preview": "Preview version · Portfolio and contact details coming soon.",
+  "skip": "Skip to content",
+  "nav": [
+    "Work",
+    "Craft",
+    "History",
+    "Founders",
+    "Contact"
+  ],
+  "menu": "Menu",
+  "close": "Close",
+  "eyebrow": "SINCE 1988 / ITAIPAVA",
+  "headline": "Precision<br>in every detail.",
+  "intro": "Bespoke carpentry and joinery. Experience, materials and a thoughtful approach to every project.",
+  "cta": "Explore our work",
+  "scroll": "MATERIAL. FORM. CRAFT.",
+  "workTitle": "Let the work<br>speak for itself.",
+  "workIntro": "Furniture and timber solutions that respect the architectural vision, from the drawing to the smallest detail.",
+  "pending": "Selected work coming soon",
+  "photo": "Space reserved for a photograph of completed work.",
+  "workNote": "We are bringing our archive together. Project photography, execution details and credits will be shared here.",
+  "craftTitle": "Where drawings<br>meet materials.",
+  "craftIntro": "We collaborate with architects, designers and builders to bring bespoke projects to life. Practical expertise meets a sensitivity to form.",
+  "craftItems": [
+    [
+      "Furniture",
+      "Bespoke pieces and interiors in dialogue with the architecture."
+    ],
+    [
+      "Stairs, doors and windows",
+      "Timber solutions that connect spaces and frame openings."
+    ],
+    [
+      "Flooring and structures",
+      "Carpentry for floors, roofs and timber structures."
+    ]
+  ],
+  "historyTitle": "Rooted in Itaipava.<br>Since 1988.",
+  "history": "Ferarte was founded in Itaipava, in the mountain region of Rio de Janeiro. Its name brings together Ferreira and Duarte, while also evoking the art of making. A history built on carpentry and joinery, a knowledge of timber and a close relationship with each project.",
+  "historySmall": "ITAIPAVA / MOUNTAIN REGION / RIO DE JANEIRO",
+  "founderTitle": "The people behind<br>the beginning.",
+  "founderIntro": "The brothers who founded Ferarte.",
+  "portrait": "Portrait coming soon",
+  "bio": "Biography coming soon.",
+  "founder": "BROTHER & FOUNDER",
+  "contactTitle": "Your next project<br>starts with a conversation.",
+  "contactIntro": "Bespoke carpentry and joinery in the mountain region and city of Rio de Janeiro.",
+  "soon": "Coming soon",
+  "footer": "Carpentry & Joinery · Since 1988",
+  "reserved": "All rights reserved.",
+  "enlarge": "Enlarge photograph",
+  "previous": "Previous photograph",
+  "next": "Next photograph"
+}

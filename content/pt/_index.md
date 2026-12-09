@@ -1,4 +1,4 @@
 +++
 title = "Ferarte"
-description = "Carpintaria e marcenaria sob medida. Experiência, matéria e sensibilidade na execução de cada projeto."
+description = "Carpintaria e marcenaria sob medida. Experiência, dedicação e responsabilidade na execução de cada projeto."
 +++

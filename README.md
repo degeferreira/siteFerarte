@@ -63,3 +63,11 @@ Fontes locais: Lato Regular/Semibold e DejaVu Sans Mono. Licenças em `static/fo
 ## Conferência
 
 Verifique os dois idiomas em celular e desktop, navegação por teclado, menu móvel, ausência de rolagem horizontal e galeria (após cadastrar fotos). Confira links e imagens com a base `/siteFerarte/`, além do aviso e do `noindex` no modo de prévia.
+
+## Versão escura
+
+O botão “Modo escuro” / “Dark mode” alterna as versões clara e escura. Sem preferência salva, o site acompanha o sistema operacional. A escolha manual é mantida localmente e vale para os dois idiomas; o site continua funcionando se o armazenamento local estiver indisponível. Na aplicação escura, usa fundo Mata e texto marfim, preservando cores das fotografias.
+
+## Kit de mídia
+
+O kit está em `static/media-kit/`, com ZIP, SVGs, PNGs e guia de uso. As assinaturas preservam os caminhos e proporções do manual. Para regenerar os arquivos, execute `python3 scripts/build-media-kit.py` (requer as bibliotecas do sistema librsvg e Cairo, FontTools e as fontes Lato instaladas). O guia especifica tamanhos, aplicação sobre fundos e área de proteção.

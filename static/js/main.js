@@ -1,3 +1,21 @@
+const themeButton = document.querySelector('.theme-toggle');
+const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
+let explicitTheme;
+try { explicitTheme = localStorage.getItem('ferarte-theme'); } catch {}
+function setTheme(dark) {
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  themeButton.setAttribute('aria-pressed', String(dark));
+}
+setTheme(document.documentElement.dataset.theme === 'dark');
+themeButton.addEventListener('click', () => {
+  const dark = document.documentElement.dataset.theme !== 'dark';
+  explicitTheme = dark ? 'dark' : 'light';
+  setTheme(dark);
+  try { localStorage.setItem('ferarte-theme', explicitTheme); } catch {}
+});
+systemTheme.addEventListener('change', event => {
+  if (explicitTheme !== 'dark' && explicitTheme !== 'light') setTheme(event.matches);
+});
 const toggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('#navigation');
 const closeMenu = () => { toggle.setAttribute('aria-expanded', 'false'); nav.classList.remove('open'); };

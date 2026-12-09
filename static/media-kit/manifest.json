@@ -1,0 +1,98 @@
+[
+  {
+    "name": "avatar",
+    "scheme": "escuro",
+    "width": 1080,
+    "height": 1080,
+    "svg": "social/ferarte-avatar-escuro-1080x1080.svg",
+    "png": "social/ferarte-avatar-escuro-1080x1080.png"
+  },
+  {
+    "name": "post-quadrado",
+    "scheme": "escuro",
+    "width": 1080,
+    "height": 1080,
+    "svg": "social/ferarte-post-quadrado-escuro-1080x1080.svg",
+    "png": "social/ferarte-post-quadrado-escuro-1080x1080.png"
+  },
+  {
+    "name": "post-vertical",
+    "scheme": "escuro",
+    "width": 1080,
+    "height": 1350,
+    "svg": "social/ferarte-post-vertical-escuro-1080x1350.svg",
+    "png": "social/ferarte-post-vertical-escuro-1080x1350.png"
+  },
+  {
+    "name": "story",
+    "scheme": "escuro",
+    "width": 1080,
+    "height": 1920,
+    "svg": "social/ferarte-story-escuro-1080x1920.svg",
+    "png": "social/ferarte-story-escuro-1080x1920.png"
+  },
+  {
+    "name": "capa-linkedin",
+    "scheme": "escuro",
+    "width": 1584,
+    "height": 396,
+    "svg": "social/ferarte-capa-linkedin-escuro-1584x396.svg",
+    "png": "social/ferarte-capa-linkedin-escuro-1584x396.png"
+  },
+  {
+    "name": "compartilhamento",
+    "scheme": "escuro",
+    "width": 1200,
+    "height": 630,
+    "svg": "social/ferarte-compartilhamento-escuro-1200x630.svg",
+    "png": "social/ferarte-compartilhamento-escuro-1200x630.png"
+  },
+  {
+    "name": "avatar",
+    "scheme": "claro",
+    "width": 1080,
+    "height": 1080,
+    "svg": "social/ferarte-avatar-claro-1080x1080.svg",
+    "png": "social/ferarte-avatar-claro-1080x1080.png"
+  },
+  {
+    "name": "post-quadrado",
+    "scheme": "claro",
+    "width": 1080,
+    "height": 1080,
+    "svg": "social/ferarte-post-quadrado-claro-1080x1080.svg",
+    "png": "social/ferarte-post-quadrado-claro-1080x1080.png"
+  },
+  {
+    "name": "post-vertical",
+    "scheme": "claro",
+    "width": 1080,
+    "height": 1350,
+    "svg": "social/ferarte-post-vertical-claro-1080x1350.svg",
+    "png": "social/ferarte-post-vertical-claro-1080x1350.png"
+  },
+  {
+    "name": "story",
+    "scheme": "claro",
+    "width": 1080,
+    "height": 1920,
+    "svg": "social/ferarte-story-claro-1080x1920.svg",
+    "png": "social/ferarte-story-claro-1080x1920.png"
+  },
+  {
+    "name": "capa-linkedin",
+    "scheme": "claro",
+    "width": 1584,
+    "height": 396,
+    "svg": "social/ferarte-capa-linkedin-claro-1584x396.svg",
+    "png": "social/ferarte-capa-linkedin-claro-1584x396.png"
+  },
+  {
+    "name": "compartilhamento",
+    "scheme": "claro",
+    "width": 1200,
+    "height": 630,
+    "svg": "social/ferarte-compartilhamento-claro-1200x630.svg",
+    "png": "social/ferarte-compartilhamento-claro-1200x630.png"
+  }
+]

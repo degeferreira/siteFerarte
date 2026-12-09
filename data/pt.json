@@ -51,5 +51,7 @@
   "reserved": "Todos os direitos reservados.",
   "enlarge": "Ampliar fotografia",
   "previous": "Fotografia anterior",
-  "next": "Próxima fotografia"
+  "next": "Próxima fotografia",
+  "darkMode": "Modo escuro",
+  "mediaKit": "Kit de mídia"
 }

@@ -1,0 +1,14 @@
+FERARTE — CAPAS DE DESTAQUES
+
+Cinco categorias, fáceis de manter:
+Trabalhos: fotos e vídeos de projetos concluídos.
+Serviços: o que a Ferarte faz, com exemplos simples.
+Oficina: bastidores, ferramentas e detalhes da execução.
+Sobre: os irmãos, a equipe e a história da marca.
+Contato: endereço, horários e caminhos para falar pelo WhatsApp.
+
+Use os PNGs de 1080 × 1080 px em Editar destaque > Editar capa.
+Centralize a imagem, sem zoom. Os símbolos foram preparados para recorte circular.
+Coloque o nome da categoria no campo de título do destaque.
+Os SVGs são matrizes vetoriais; PREVIA-destaques.png serve apenas para conferência.
+Atualize quando houver novidade; não é necessário manter frequência fixa.

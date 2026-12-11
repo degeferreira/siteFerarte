@@ -16,7 +16,11 @@ Os registros abaixo foram salvos e reabertos para conferência em 10/12/2026. A 
 
 Não usar `/siteFerarte/` no destino CNAME. Não é necessário trocar os servidores DNS para usar o GitHub Pages. Caso a zona já tenha registros A/AAAA para outro site, substituir apenas os conflitos deste domínio. Não criar wildcard.
 
-## Finalizar
+## Ativação concluída em 11/12/2026
+
+DNS propagado e certificado aprovado para o domínio principal e www. A reassociação do domínio no GitHub reiniciou a emissão do certificado. Enforce HTTPS ativado. Validação TLS real passou para ambos os nomes. As três páginas, sitemap e robots responderam 200 via HTTPS. HTTP e www redirecionaram para https://marcenariaferarte.com.br/.
+
+## Referência de configuração e próximos passos
 
 1. Aguardar a propagação da zona já salva. O GitHub informa que alterações de DNS podem levar até 24 horas. Na primeira consulta após o salvamento, os resolvedores públicos ainda não retornavam os registros e o GitHub ainda não havia emitido o certificado.
 2. Conferir a validação em Settings → Pages. Quando o certificado estiver emitido, ativar Enforce HTTPS.

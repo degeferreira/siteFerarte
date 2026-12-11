@@ -23,6 +23,7 @@
 <section class="service-area wrap" aria-labelledby="service-area-title"><h2 id="service-area-title">{{ $t.areaTitle }}</h2><p>{{ $t.areaText }}</p></section>
 <section id="contact" class="contact"><div class="wrap"><p class="eyebrow">{{ index $t.nav 4 }}</p><h2>{{ $t.contactTitle | safeHTML }}</h2><div class="contact-bottom"><p>{{ $t.contactIntro }}</p><dl>
 <div><dt>Instagram</dt><dd><a href="{{ site.Params.instagram }}">{{ site.Params.instagramHandle }}</a></dd></div>
+<div><dt>{{ $t.telephoneLabel }}</dt><dd><a href="tel:{{ site.Params.telephone }}">{{ site.Params.telephoneDisplay }}</a></dd></div>
 <div><dt>WhatsApp</dt><dd class="whatsapp-links"><a href="https://wa.me/{{ site.Params.whatsapp }}">{{ $t.whatsappDedeco }}</a><a href="https://wa.me/{{ site.Params.whatsappCarlos }}">{{ $t.whatsappCarlos }}</a></dd></div>
 {{ with site.Params.email }}<div><dt>{{ $t.emailLabel }}</dt><dd><a href="mailto:{{ . }}">{{ . }}</a></dd></div>{{ end }}
 <div><dt>{{ $t.addressLabel }}</dt><dd><address>{{ site.Params.streetAddress }}<br>{{ site.Params.addressLocality }}, Rio de Janeiro<br>{{ $t.countryLabel }} · {{ site.Params.postalCode }}</address></dd></div>

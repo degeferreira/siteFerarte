@@ -1,6 +1,7 @@
 """Generate a continuous three-post panel from the original outlined signature."""
 from pathlib import Path
 import ctypes, xml.etree.ElementTree as ET, zipfile
+from copy import deepcopy
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
 from PIL import Image
@@ -20,8 +21,29 @@ def text(parent,value,x,y,size,color=FG):
 r=el('svg',width=3240,height=1440,viewBox='0 0 3240 1440')
 r.append(el('rect',width=3240,height=1440,fill=BG))
 text(r,'ITAIPAVA · PETRÓPOLIS · RIO DE JANEIRO',1620,155,38,SUPPORT)
-logo=ET.parse(ROOT/'static/images/ferarte-logo.svg').getroot()
-logo.set('viewBox','66 200 298 63');logo.set('width','2900');logo.set('height',str(2900*63/298));logo.set('x','170');logo.set('y','310');r.append(logo)
+source=ET.parse(ROOT/'static/images/ferarte-logo.svg').getroot()
+defs=source.find('{'+NS+'}defs')
+groups=source.findall('{'+NS+'}g')
+# Treat the three posts as separate safe areas: no letter crosses a tile edge.
+# Keep the original outlined glyphs rather than retyping the wordmark.
+def piece(items,box,x,y,w):
+ v=el('svg',viewBox=' '.join(map(str,box)),x=x,y=y,width=w,height=w*box[3]/box[2])
+ v.append(deepcopy(defs))
+ for item in items:v.append(deepcopy(item))
+ r.append(v)
+symbols=[e for e in source if e.tag.endswith('path') and e.get('fill')!='none']
+piece(symbols,[66,211,79.4,39.3],170,405,710)
+# FER and ARTE have generous margins at the centre/right boundary.
+word=list(groups[0]);left=deepcopy(groups[0]);right=deepcopy(groups[0])
+for item in list(left):left.remove(item)
+for item in list(right):right.remove(item)
+for item in word[:3]:left.append(deepcopy(item))
+for item in word[3:]:right.append(deepcopy(item))
+piece([left],[181,209,76,29],1320,405,684)
+piece([right],[259,209,105,29],2220,405,945)
+# Keep the supporting line as whole words within each post, away from edges.
+text(r,'CARPINTARIA',1662,810,62)
+text(r,'& MARCENARIA',2690,810,62)
 for x in [150,1230,2310]:r.append(el('line',x1=x,y1=1030,x2=x+780,y2=1030,stroke=SUPPORT,**{'stroke-width':2}))
 text(r,'CARLOS AUGUSTO',540,1115,35,SUPPORT);text(r,'(24) 98852-5138',540,1195,62);text(r,'WhatsApp',540,1260,32);text(r,'marcenariaferarte.com.br',540,1360,32,SUPPORT)
 text(r,'ESTRADA UNIÃO E INDÚSTRIA, 13323',1620,1115,34)
@@ -55,6 +77,8 @@ im.resize((1628,720)).save(OUT/'PREVIA-grid.png')
 Arquivos finais: ferarte-01-esquerda.png, ferarte-02-centro.png e ferarte-03-direita.png.
 Cada imagem mede 1080 × 1440 px (3:4). Os SVGs são as matrizes vetoriais.
 A prévia mostra as três imagens na posição final, com pequenos intervalos.
+Versão corrigida: letras e palavras ficam dentro de cada post, sem cortes nas divisões.
+Substitua os três posts anteriores para manter a mesma escala e composição.
 
 Publique como TRÊS POSTS SEPARADOS, não como carrossel. Preserve o enquadramento 3:4, sem zoom ou recorte.
 Para a ordem cronológica padrão: publique direita (03), centro (02), esquerda (01).

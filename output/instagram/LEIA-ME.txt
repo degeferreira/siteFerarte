@@ -3,6 +3,8 @@ FERARTE — PAINEL DE TRÊS PUBLICAÇÕES
 Arquivos finais: ferarte-01-esquerda.png, ferarte-02-centro.png e ferarte-03-direita.png.
 Cada imagem mede 1080 × 1440 px (3:4). Os SVGs são as matrizes vetoriais.
 A prévia mostra as três imagens na posição final, com pequenos intervalos.
+Versão corrigida: letras e palavras ficam dentro de cada post, sem cortes nas divisões.
+Substitua os três posts anteriores para manter a mesma escala e composição.
 
 Publique como TRÊS POSTS SEPARADOS, não como carrossel. Preserve o enquadramento 3:4, sem zoom ou recorte.
 Para a ordem cronológica padrão: publique direita (03), centro (02), esquerda (01).

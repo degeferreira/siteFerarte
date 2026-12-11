@@ -1,0 +1,32 @@
+FERARTE — PAINEL DE TRÊS PUBLICAÇÕES
+
+Arquivos finais: ferarte-01-esquerda.png, ferarte-02-centro.png e ferarte-03-direita.png.
+Cada imagem mede 1080 × 1350 px (4:5). Os SVGs são as matrizes vetoriais.
+A prévia simula o recorte central 3:4 da grade, com pequenos intervalos.
+As margens laterais dos arquivos compensam esse recorte.
+Versão alinhada: símbolo e tipografia têm o mesmo centro vertical.
+A tipografia original permanece inteira e com seu espaçamento preservado.
+A divisão entre os posts centrais passa entre o A e o segundo R.
+Substitua os três posts anteriores para manter a mesma escala e composição.
+
+Publique como TRÊS POSTS SEPARADOS, não como carrossel. Preserve o enquadramento 4:5 completo, sem zoom. Na grade, use a prévia centralizada.
+Para a ordem cronológica padrão: publique direita (03), centro (02), esquerda (01).
+Ao fixar ou reordenar, confira a posição final da esquerda para a direita: 01 / 02 / 03.
+Se o aplicativo alterar a ordem de fixação ou o recorte da prévia, ajuste-os no próprio perfil para recompor o painel.
+Não publicar o arquivo PREVIA-grid nem o painel completo como um dos três posts.
+
+Carlos Augusto: (24) 98852-5138
+Luiz Cláudio “Dedeco”: (24) 98839-7670
+Estrada União e Indústria, 13323, Petrópolis, Rio de Janeiro, Brasil, CEP 25740-360
+Instagram: @marcenariaferarte
+Site: https://marcenariaferarte.com.br/
+
+Legenda sugerida:
+Ferarte — carpintaria e marcenaria sob medida desde 1988.
+Em Itaipava e Petrópolis, com atendimento também à cidade do Rio de Janeiro.
+WhatsApp: Carlos Augusto (24) 98852-5138 | Dedeco (24) 98839-7670.
+Estrada União e Indústria, 13323, Petrópolis — RJ, CEP 25740-360.
+@marcenariaferarte
+Site: marcenariaferarte.com.br
+
+Texto alternativo: descrever em cada post a parte da assinatura Ferarte e os dados que nele aparecem. As três publicações, lado a lado, formam a marca completa.

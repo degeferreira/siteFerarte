@@ -6,7 +6,7 @@ from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
 from PIL import Image
 ROOT=Path(__file__).resolve().parents[1]
-OUT=ROOT/'output/instagram';OUT.mkdir(parents=True,exist_ok=True)
+OUT=ROOT/'output/instagram/alinhado';OUT.mkdir(parents=True,exist_ok=True)
 NS='http://www.w3.org/2000/svg';ET.register_namespace('',NS)
 FG='#F1EEE5';BG='#23382D';SUPPORT='#B5A78D'
 def el(tag,**attrs):return ET.Element('{'+NS+'}'+tag,{k:str(v) for k,v in attrs.items()})
@@ -18,39 +18,44 @@ def text(parent,value,x,y,size,color=FG):
   g=cmap[ord(char)];pen=SVGPathPen(glyphs);glyphs[g].draw(pen)
   if pen.getCommands():parent.append(el('path',d=pen.getCommands(),fill=color,transform=f'translate({x} {y}) scale({size/upm} {-size/upm})'))
   x+=font['hmtx'][g][0]*size/upm
-r=el('svg',width=3240,height=1440,viewBox='0 0 3240 1440')
-r.append(el('rect',width=3240,height=1440,fill=BG))
-text(r,'ITAIPAVA · PETRÓPOLIS · RIO DE JANEIRO',1620,155,38,SUPPORT)
+# Design in the profile's visible 3:4 windows, then add feed crop margins.
+# Each upload is 1080x1350; its central 1012px forms the continuous panel.
+r=el('svg',width=3036,height=1350,viewBox='0 0 3036 1350')
+r.append(el('rect',x=-34,width=3104,height=1350,fill=BG))
+text(r,'ITAIPAVA · PETRÓPOLIS · RIO DE JANEIRO',1518,140,35,SUPPORT)
 source=ET.parse(ROOT/'static/images/ferarte-logo.svg').getroot()
 defs=source.find('{'+NS+'}defs')
 groups=source.findall('{'+NS+'}g')
-# Treat the three posts as separate safe areas: no letter crosses a tile edge.
-# Keep the original outlined glyphs rather than retyping the wordmark.
 def piece(items,box,x,y,w):
  v=el('svg',viewBox=' '.join(map(str,box)),x=x,y=y,width=w,height=w*box[3]/box[2])
  v.append(deepcopy(defs))
  for item in items:v.append(deepcopy(item))
  r.append(v)
 symbols=[e for e in source if e.tag.endswith('path') and e.get('fill')!='none']
-piece(symbols,[66,211,79.4,39.3],170,405,710)
-# FER and ARTE have generous margins at the centre/right boundary.
-word=list(groups[0]);left=deepcopy(groups[0]);right=deepcopy(groups[0])
-for item in list(left):left.remove(item)
-for item in list(right):right.remove(item)
-for item in word[:3]:left.append(deepcopy(item))
-for item in word[3:]:right.append(deepcopy(item))
-piece([left],[181,209,76,29],1450,405,684)
-piece([right],[259,209,105,29],2190,405,945)
-# Keep the supporting line as whole words within each post, away from edges.
-text(r,'CARPINTARIA',1792,810,62)
-text(r,'& MARCENARIA',2660,810,62)
-for x in [150,1230,2310]:r.append(el('line',x1=x,y1=1030,x2=x+780,y2=1030,stroke=SUPPORT,**{'stroke-width':2}))
-text(r,'CARLOS AUGUSTO',540,1115,35,SUPPORT);text(r,'(24) 98852-5138',540,1195,62);text(r,'WhatsApp',540,1260,32);text(r,'marcenariaferarte.com.br',540,1360,32,SUPPORT)
-text(r,'ESTRADA UNIÃO E INDÚSTRIA, 13323',1620,1115,34)
-text(r,'Petrópolis · Rio de Janeiro · Brasil',1620,1170,35)
-text(r,'CEP 25740-360',1620,1225,35)
-text(r,'@marcenariaferarte',1620,1325,40,SUPPORT)
-text(r,'LUIZ CLÁUDIO “DEDECO”',2700,1115,35,SUPPORT);text(r,'(24) 98839-7670',2700,1195,62);text(r,'WhatsApp',2700,1260,32)
+# Original outlined wordmark, with its original spacing intact. The seam is
+# between A and R, leaving the entire A in the middle post.
+scale=9
+word_center_y=680-26.546875*scale/2
+symbol_width=79.351562*scale
+symbol_height=39.117187*scale
+piece(symbols,[66,211.089844,79.351562,39.117187],
+      930-symbol_width,word_center_y-symbol_height/2,symbol_width)
+piece([groups[0]],[181,209,183,29],1050.38,427.64,1647)
+text(r,'CARPINTARIA',1518,810,54)
+text(r,'& MARCENARIA',2440,810,54)
+for center in [506,1518,2530]:
+ r.append(el('line',x1=center-390,y1=990,x2=center+390,y2=990,stroke=SUPPORT,**{'stroke-width':2}))
+text(r,'CARLOS AUGUSTO',506,1070,35,SUPPORT)
+text(r,'(24) 98852-5138',506,1150,60)
+text(r,'WhatsApp',506,1215,32)
+text(r,'marcenariaferarte.com.br',506,1310,32,SUPPORT)
+text(r,'ESTRADA UNIÃO E INDÚSTRIA, 13323',1518,1070,33)
+text(r,'Petrópolis · Rio de Janeiro · Brasil',1518,1125,34)
+text(r,'CEP 25740-360',1518,1180,34)
+text(r,'@marcenariaferarte',1518,1280,39,SUPPORT)
+text(r,'LUIZ CLÁUDIO “DEDECO”',2530,1070,35,SUPPORT)
+text(r,'(24) 98839-7670',2530,1150,60)
+text(r,'WhatsApp',2530,1215,32)
 master=OUT/'ferarte-painel-completo.svg';ET.ElementTree(r).write(master,encoding='utf-8',xml_declaration=True)
 # Rasterize all three views independently from one common SVG coordinate system.
 R=ctypes.CDLL('librsvg-2.so.2');C=ctypes.CDLL('libcairo.so.2');G=ctypes.CDLL('libgobject-2.0.so.0')
@@ -65,22 +70,25 @@ def render(path,width,height):
  assert R.rsvg_handle_render_cairo(handle,ctx)
  assert C.cairo_surface_write_to_png(surface,str(path.with_suffix('.png')).encode())==0
  C.cairo_destroy(ctx);C.cairo_surface_destroy(surface);G.g_object_unref(handle)
-render(master,3240,1440)
+render(master,3036,1350)
 for i,name in enumerate(['01-esquerda','02-centro','03-direita']):
- r.set('width','1080');r.set('height','1440');r.set('viewBox',f'{i*1080} 0 1080 1440');p=OUT/f'ferarte-{name}.svg';ET.ElementTree(r).write(p,encoding='utf-8',xml_declaration=True);render(p,1080,1440)
+ r.set('width','1080');r.set('height','1350');r.set('viewBox',f'{i*1012-34} 0 1080 1350');p=OUT/f'ferarte-{name}.svg';ET.ElementTree(r).write(p,encoding='utf-8',xml_declaration=True);render(p,1080,1350)
 # A compact visual preview with the real grid gaps.
-im=Image.new('RGB',(3256,1440),'#ffffff')
-for i,name in enumerate(['01-esquerda','02-centro','03-direita']):im.paste(Image.open(OUT/f'ferarte-{name}.png'),(i*1088,0))
-im.resize((1628,720)).save(OUT/'PREVIA-grid.png')
+im=Image.new('RGB',(3044,1350),'#0d1114')
+for i,name in enumerate(['01-esquerda','02-centro','03-direita']):im.paste(Image.open(OUT/f'ferarte-{name}.png').crop((34,0,1046,1350)),(i*1016,0))
+im.resize((1522,675)).save(OUT/'PREVIA-grid.png')
 (OUT/'LEIA-ME.txt').write_text('''FERARTE — PAINEL DE TRÊS PUBLICAÇÕES
 
 Arquivos finais: ferarte-01-esquerda.png, ferarte-02-centro.png e ferarte-03-direita.png.
-Cada imagem mede 1080 × 1440 px (3:4). Os SVGs são as matrizes vetoriais.
-A prévia mostra as três imagens na posição final, com pequenos intervalos.
-Versão corrigida: letras e palavras ficam dentro de cada post, sem cortes nas divisões.
+Cada imagem mede 1080 × 1350 px (4:5). Os SVGs são as matrizes vetoriais.
+A prévia simula o recorte central 3:4 da grade, com pequenos intervalos.
+As margens laterais dos arquivos compensam esse recorte.
+Versão alinhada: símbolo e tipografia têm o mesmo centro vertical.
+A tipografia original permanece inteira e com seu espaçamento preservado.
+A divisão entre os posts centrais passa entre o A e o segundo R.
 Substitua os três posts anteriores para manter a mesma escala e composição.
 
-Publique como TRÊS POSTS SEPARADOS, não como carrossel. Preserve o enquadramento 3:4, sem zoom ou recorte.
+Publique como TRÊS POSTS SEPARADOS, não como carrossel. Preserve o enquadramento 4:5 completo, sem zoom. Na grade, use a prévia centralizada.
 Para a ordem cronológica padrão: publique direita (03), centro (02), esquerda (01).
 Ao fixar ou reordenar, confira a posição final da esquerda para a direita: 01 / 02 / 03.
 Se o aplicativo alterar a ordem de fixação ou o recorte da prévia, ajuste-os no próprio perfil para recompor o painel.
@@ -90,7 +98,7 @@ Carlos Augusto: (24) 98852-5138
 Luiz Cláudio “Dedeco”: (24) 98839-7670
 Estrada União e Indústria, 13323, Petrópolis, Rio de Janeiro, Brasil, CEP 25740-360
 Instagram: @marcenariaferarte
-Site planejado: marcenariaferarte.com.br (domínio registrado; ativação em andamento)
+Site: https://marcenariaferarte.com.br/
 
 Legenda sugerida:
 Ferarte — carpintaria e marcenaria sob medida desde 1988.
@@ -102,7 +110,7 @@ Site: marcenariaferarte.com.br
 
 Texto alternativo: descrever em cada post a parte da assinatura Ferarte e os dados que nele aparecem. As três publicações, lado a lado, formam a marca completa.
 ''')
-with zipfile.ZipFile(OUT/'Ferarte_Instagram_3_Posts.zip','w',zipfile.ZIP_DEFLATED) as z:
+with zipfile.ZipFile(OUT/'Ferarte_Instagram_3_Posts_Alinhado.zip','w',zipfile.ZIP_DEFLATED) as z:
  for p in sorted(OUT.iterdir()):
   if p.suffix in ['.png','.svg','.txt']:z.write(p,p.name)
 print(OUT)

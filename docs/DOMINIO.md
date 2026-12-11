@@ -24,6 +24,12 @@ Não usar `/siteFerarte/` no destino CNAME. Não é necessário trocar os servid
 4. Enviar o sitemap nas propriedades do domínio no Google Search Console e no Bing Webmaster Tools. Atualizar o link do Instagram.
 5. Para proteger a associação, verificar o domínio nas configurações da conta GitHub com o TXT individual gerado pelo próprio GitHub.
 
-O workflow usa Configure Pages para obter a URL de publicação. Em publicação por GitHub Actions, o arquivo CNAME não é necessário. O HTTPS só pode ser confirmado depois que DNS e certificado estiverem prontos.
+O workflow usa o baseURL HTTPS explícito de hugo.toml. Configure Pages pode retornar HTTP durante a emissão do certificado; esse valor não deve sobrescrever o canonical do site. Em publicação por GitHub Actions, o arquivo CNAME não é necessário. O HTTPS só pode ser confirmado depois que DNS e certificado estiverem prontos.
 
 Documentação: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site
+
+## Diagnóstico da transição
+
+Na rechecagem de 10/12/2026, os cinco registros continuavam persistidos no painel, mas os servidores autoritativos a.auto.dns.br e b.auto.dns.br ainda respondiam a zona antiga sem A e sem www. O Registro.br informa até 3 horas para alterações entre modos de DNS. A consulta direta ao servidor do GitHub com o cabeçalho Host correto retornou 200 em PT, EN e FR, com os WhatsApps corretos. O HTTPS foi tentado, mas a API informou que o certificado ainda não existe. Não refazer registros corretos nem alternar novamente o modo DNS durante a transição.
+
+Fonte: https://registro.br/tecnologia/caracteristicas-tecnicas/

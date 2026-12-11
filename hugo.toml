@@ -7,6 +7,8 @@ disableKinds = ['taxonomy', 'term', 'RSS']
 [params]
   preview = true
   searchIndexable = true
+  googleSiteVerification = ''
+  bingSiteVerification = ''
   instagram = 'https://www.instagram.com/marcenariaferarte/'
   telephone = '+552420176714'
   telephoneDisplay = '(24) 2017-6714'

@@ -1,4 +1,4 @@
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{{ range site.Sites }}<url><loc>{{ .Home.Permalink }}</loc></url>{{ end }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+{{ range site.Sites }}<url><loc>{{ .Home.Permalink }}</loc>{{ range .Data.projects }}{{ with .image }}<image:image><image:loc>{{ . | absURL }}</image:loc></image:image>{{ end }}{{ end }}</url>{{ end }}
 </urlset>

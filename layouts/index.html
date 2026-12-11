@@ -2,10 +2,13 @@
 <!doctype html><html lang="{{ site.Language.LanguageCode }}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 {{ partial "seo.html" . }}
-<link rel="icon" href="{{ "images/favicon.svg" | relURL }}" type="image/svg+xml">
+<link rel="icon" href="{{ "images/favicon.svg" | relURL }}" type="image/svg+xml" sizes="any">
+<link rel="icon" href="{{ "images/favicon-96.png" | relURL }}" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="{{ "images/apple-touch-icon.png" | relURL }}" sizes="180x180">
 <script src="{{ "js/theme-init.js" | relURL }}"></script>
 <link rel="preload" href="{{ "fonts/Lato-Regular.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
-{{ $css := resources.Get "css/main.css" | fingerprint }}
+<link rel="preload" href="{{ "fonts/Lato-Semibold.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+{{ $css := resources.Get "css/main.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}"><script src="{{ "js/main.js" | relURL }}" defer></script>
 </head><body><a class="skip" href="#main">{{ $t.skip }}</a>
 {{ if site.Params.preview }}<aside class="preview">{{ $t.preview }}</aside>{{ end }}
@@ -21,12 +24,13 @@
 <section id="history" class="history"><div class="wrap history-layout"><div><p class="eyebrow">{{ index $t.nav 2 }}</p><h2>{{ $t.historyTitle | safeHTML }}</h2></div><div class="history-copy"><span class="year" aria-hidden="true">1988</span><p>{{ $t.history }}</p><p class="eyebrow">{{ $t.historySmall }}</p></div></div></section>
 <section id="founders" class="founders wrap"><p class="eyebrow">{{ index $t.nav 3 }}</p><div class="heading-row"><h2>{{ $t.founderTitle | safeHTML }}</h2><p>{{ $t.founderIntro }}</p></div><div class="founder-grid">{{ range site.Data.founders }}<article>{{ if .image }}<img class="portrait" src="{{ .image | relURL }}" alt="{{ .name }}" loading="lazy">{{ else }}<div class="portrait portrait-placeholder"><span class="portrait-shape" aria-hidden="true"></span><span>{{ $t.portrait }}</span></div>{{ end }}<p class="eyebrow founder-role">{{ $t.founder }}</p><h3>{{ .name }}</h3><p>{{ with index .bio site.Language.Lang }}{{ . }}{{ else }}{{ $t.bio }}{{ end }}</p></article>{{ end }}</div></section>
 <section class="service-area wrap" aria-labelledby="service-area-title"><h2 id="service-area-title">{{ $t.areaTitle }}</h2><p>{{ $t.areaText }}</p></section>
+<section class="faq wrap" aria-labelledby="faq-title"><h2 id="faq-title">{{ $t.faqTitle }}</h2><div class="faq-list">{{ range $t.faq }}<details><summary>{{ index . 0 }}</summary><p>{{ replace (index . 1) "{telephone}" (cond (eq site.Language.Lang "pt") site.Params.telephoneDisplay (printf "+55 %s" site.Params.telephoneDisplay)) }}</p></details>{{ end }}</div></section>
 <section id="contact" class="contact"><div class="wrap"><p class="eyebrow">{{ index $t.nav 4 }}</p><h2>{{ $t.contactTitle | safeHTML }}</h2><div class="contact-bottom"><p>{{ $t.contactIntro }}</p><dl>
 <div><dt>Instagram</dt><dd><a href="{{ site.Params.instagram }}">{{ site.Params.instagramHandle }}</a></dd></div>
 <div><dt>{{ $t.telephoneLabel }}</dt><dd><a href="tel:{{ site.Params.telephone }}">{{ site.Params.telephoneDisplay }}</a></dd></div>
 <div><dt>WhatsApp</dt><dd class="whatsapp-links"><a href="https://wa.me/{{ site.Params.whatsapp }}">{{ $t.whatsappDedeco }}</a><a href="https://wa.me/{{ site.Params.whatsappCarlos }}">{{ $t.whatsappCarlos }}</a></dd></div>
 {{ with site.Params.email }}<div><dt>{{ $t.emailLabel }}</dt><dd><a href="mailto:{{ . }}">{{ . }}</a></dd></div>{{ end }}
-<div><dt>{{ $t.addressLabel }}</dt><dd><address>{{ site.Params.streetAddress }}<br>{{ site.Params.addressLocality }}, Rio de Janeiro<br>{{ $t.countryLabel }} · {{ site.Params.postalCode }}</address></dd></div>
+<div><dt>{{ $t.addressLabel }}</dt><dd><address>{{ site.Params.streetAddress }}<br>{{ site.Params.addressLocality }}, Rio de Janeiro<br>{{ $t.countryLabel }} · {{ site.Params.postalCode }}</address><a class="map-link" href="{{ printf "https://www.google.com/maps/search/?%s" (querify "api" "1" "query" (printf "Ferarte, %s, Itaipava, %s, %s, %s" site.Params.streetAddress site.Params.addressLocality site.Params.addressRegion site.Params.postalCode)) }}">{{ $t.mapLabel }}</a></dd></div>
 </dl></div></div></section></main>
 <footer class="footer wrap"><p>FERARTE <span>/ {{ $t.footer }}</span></p><p><a href="{{ "media-kit/ferarte-kit-de-midia.zip" | relURL }}" download>{{ $t.mediaKit }}</a></p><p>© {{ now.Year }} Ferarte. {{ $t.reserved }}</p></footer>
 <dialog class="lightbox" aria-label="{{ $t.enlarge }}"><button class="lightbox-close">{{ $t.close }}</button><img alt=""><p class="lightbox-caption"></p><div class="lightbox-controls"><button class="lightbox-prev">{{ $t.previous }}</button><button class="lightbox-next">{{ $t.next }}</button></div></dialog>

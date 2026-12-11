@@ -10,7 +10,7 @@
   ],
   "menu": "Menu",
   "close": "Close",
-  "eyebrow": "SINCE 1988 / ITAIPAVA",
+  "eyebrow": "CARPENTRY & JOINERY / ITAIPAVA · PETRÓPOLIS / SINCE 1988",
   "headline": "Care in<br>every detail.",
   "intro": "Bespoke carpentry and joinery in Itaipava, Petrópolis and the city of Rio de Janeiro. Experience, dedication and accountability in the execution of every project.",
   "cta": "Explore our work",
@@ -24,12 +24,12 @@
   "craftIntro": "We collaborate with architects, designers and builders to bring bespoke projects to life. Practical expertise meets a sensitivity to form.",
   "craftItems": [
     [
-      "Furniture",
-      "Bespoke pieces and interiors in dialogue with the architecture."
+      "Bespoke furniture",
+      "Furniture, cabinets, wall panels and shelving for residential and commercial interiors, in dialogue with the architecture."
     ],
     [
       "Stairs, doors and windows",
-      "Timber solutions that connect spaces and frame openings."
+      "Bespoke timber stairs, doors and windows that connect spaces and frame openings."
     ],
     [
       "Flooring and structures",
@@ -62,5 +62,21 @@
   "whatsappDedeco": "Chat with Dedeco",
   "whatsappCarlos": "Chat with Carlos Augusto",
   "projectSource": "View Instagram post",
-  "telephoneLabel": "Workshop telephone"
+  "telephoneLabel": "Workshop telephone",
+  "mapLabel": "View location on the map",
+  "faqTitle": "About your project",
+  "faq": [
+    [
+      "Where does Ferarte work?",
+      "Our workshop is in Itaipava, at Estrada União e Indústria, 13323, Petrópolis. We serve Itaipava and Petrópolis and also undertake projects in the city of Rio de Janeiro."
+    ],
+    [
+      "What work do you undertake?",
+      "We make bespoke furniture and cabinets, wall panels, shelving, stairs, doors, windows, wood flooring and timber structures, collaborating with architects, designers and builders."
+    ],
+    [
+      "How can I discuss a quote?",
+      "Contact Dedeco or Carlos Augusto via WhatsApp, or call {telephone}. To start the conversation, send the project location, a description of the work and any measurements, photographs or drawings you have."
+    ]
+  ]
 }

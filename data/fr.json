@@ -10,7 +10,7 @@
   ],
   "menu": "Menu",
   "close": "Fermer",
-  "eyebrow": "DEPUIS 1988 / ITAIPAVA",
+  "eyebrow": "CHARPENTE ET MENUISERIE / ITAIPAVA · PETRÓPOLIS / DEPUIS 1988",
   "headline": "Le souci<br>du détail.",
   "intro": "Charpente et menuiserie sur mesure à Itaipava, Petrópolis et dans la ville de Rio de Janeiro. Expérience, engagement et sens des responsabilités dans la réalisation de chaque projet.",
   "cta": "Découvrir nos réalisations",
@@ -24,12 +24,12 @@
   "craftIntro": "Nous collaborons avec des architectes, des designers et des entreprises de construction pour réaliser des projets sur mesure. Le savoir-faire technique rencontre le sens des formes.",
   "craftItems": [
     [
-      "Mobilier",
-      "Des pièces et des aménagements sur mesure, en dialogue avec l’architecture."
+      "Mobilier sur mesure",
+      "Meubles, placards, panneaux et étagères pour espaces résidentiels et commerciaux, en dialogue avec l’architecture."
     ],
     [
       "Escaliers, portes et fenêtres",
-      "Des solutions en bois qui relient les espaces et encadrent les ouvertures."
+      "Escaliers, portes et fenêtres en bois sur mesure pour relier les espaces et encadrer les ouvertures."
     ],
     [
       "Parquets et structures",
@@ -62,5 +62,21 @@
   "whatsappDedeco": "Contacter Dedeco",
   "whatsappCarlos": "Contacter Carlos Augusto",
   "projectSource": "Voir la publication Instagram",
-  "telephoneLabel": "Téléphone de l’atelier"
+  "telephoneLabel": "Téléphone de l’atelier",
+  "mapLabel": "Voir la localisation sur la carte",
+  "faqTitle": "À propos de votre projet",
+  "faq": [
+    [
+      "Où intervient Ferarte ?",
+      "Notre atelier se trouve à Itaipava, Estrada União e Indústria, 13323, à Petrópolis. Nous intervenons à Itaipava et Petrópolis, ainsi que dans la ville de Rio de Janeiro."
+    ],
+    [
+      "Quels travaux réalisez-vous ?",
+      "Nous réalisons du mobilier et des placards sur mesure, des panneaux, des étagères, des escaliers, des portes, des fenêtres, des parquets et des structures en bois, en collaboration avec des architectes, des designers et des entreprises de construction."
+    ],
+    [
+      "Comment discuter d’un devis ?",
+      "Contactez Dedeco ou Carlos Augusto sur WhatsApp, ou appelez le {telephone}. Pour commencer, indiquez le lieu du projet et décrivez les travaux souhaités. Vous pouvez joindre des mesures, des photos ou des dessins si vous en avez."
+    ]
+  ]
 }

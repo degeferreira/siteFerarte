@@ -10,7 +10,7 @@
   ],
   "menu": "Menu",
   "close": "Fechar",
-  "eyebrow": "DESDE 1988 / ITAIPAVA",
+  "eyebrow": "MARCENARIA E CARPINTARIA / ITAIPAVA · PETRÓPOLIS / DESDE 1988",
   "headline": "Cuidado em<br>cada detalhe.",
   "intro": "Carpintaria e marcenaria sob medida em Itaipava, Petrópolis e na cidade do Rio de Janeiro. Experiência, dedicação e responsabilidade na execução de cada projeto.",
   "cta": "Conheça nosso trabalho",
@@ -24,12 +24,12 @@
   "craftIntro": "Trabalhamos em colaboração com arquitetos, designers e construtoras para materializar projetos sob medida. O domínio do fazer encontra a atenção à forma.",
   "craftItems": [
     [
-      "Mobiliário",
-      "Peças e ambientes sob medida, em diálogo com a arquitetura."
+      "Mobiliário sob medida",
+      "Móveis, armários, painéis e estantes para ambientes residenciais e comerciais, em diálogo com a arquitetura."
     ],
     [
       "Escadas e esquadrias",
-      "Soluções de madeira que conectam espaços e compõem aberturas."
+      "Escadas, portas e janelas de madeira sob medida para conectar espaços e compor aberturas."
     ],
     [
       "Assoalhos e estruturas",
@@ -62,5 +62,21 @@
   "whatsappDedeco": "Falar com Dedeco",
   "whatsappCarlos": "Falar com Carlos Augusto",
   "projectSource": "Ver publicação no Instagram",
-  "telephoneLabel": "Telefone da carpintaria"
+  "telephoneLabel": "Telefone da carpintaria",
+  "mapLabel": "Ver localização no mapa",
+  "faqTitle": "Sobre seu projeto",
+  "faq": [
+    [
+      "Onde a Ferarte atende?",
+      "Nossa carpintaria fica em Itaipava, na Estrada União e Indústria, 13323, em Petrópolis. Atendemos Itaipava e Petrópolis e também realizamos projetos na cidade do Rio de Janeiro."
+    ],
+    [
+      "Quais trabalhos vocês realizam?",
+      "Fazemos mobiliário e armários sob medida, painéis, estantes, escadas, portas, janelas, assoalhos e estruturas em madeira, em colaboração com arquitetos, designers e construtoras."
+    ],
+    [
+      "Como conversar sobre um orçamento?",
+      "Fale com Dedeco ou Carlos Augusto pelo WhatsApp, ou ligue para {telephone}. Para iniciar a conversa, envie a localização do projeto, uma descrição do trabalho e, se tiver, medidas, fotos ou desenhos."
+    ]
+  ]
 }

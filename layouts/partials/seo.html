@@ -22,6 +22,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ .Title }}"><meta name="twitter:description" content="{{ .Description }}">
 <meta name="twitter:image" content="{{ $image }}"><meta name="twitter:image:alt" content="Ferarte — Carpintaria & Marcenaria">
+{{ with site.Params.googleSiteVerification }}<meta name="google-site-verification" content="{{ . }}">{{ end }}
+{{ with site.Params.bingSiteVerification }}<meta name="msvalidate.01" content="{{ . }}">{{ end }}
 {{ $orgID := printf "%s#organization" $home }}
 {{ $areas := slice (dict "@type" "Place" "name" "Itaipava, Petrópolis, RJ, Brasil") (dict "@type" "City" "name" "Petrópolis, RJ, Brasil") (dict "@type" "City" "name" "Rio de Janeiro, RJ, Brasil") }}
 {{ $org := dict "@type" "HomeAndConstructionBusiness" "@id" $orgID "name" "Ferarte" "url" $home "logo" ("media-kit/png/ferarte-assinatura-mata.png" | absURL) "foundingDate" "1988" "foundingLocation" (dict "@type" "Place" "name" "Itaipava, Petrópolis, RJ, Brasil") "description" $t.areaText "areaServed" $areas }}
@@ -32,6 +34,25 @@
 {{ range $i, $item := $t.craftItems }}
 {{ $services = $services | append (dict "@type" "Service" "@id" (printf "%s#service-%d" $.Permalink $i) "name" (index $item 0) "description" (index $item 1) "provider" (dict "@id" $orgID) "areaServed" $areas "url" (printf "%s#craft" $.Permalink)) }}
 {{ end }}
-{{ $web := dict "@type" "WebSite" "@id" (printf "%s#website" $home) "url" $home "name" "Ferarte" "publisher" (dict "@id" $orgID) "inLanguage" (slice "pt-BR" "en" "fr") }}
-{{ $page := dict "@type" "WebPage" "@id" (printf "%s#webpage" .Permalink) "url" .Permalink "name" .Title "description" .Description "inLanguage" site.Language.LanguageCode "isPartOf" (dict "@id" (printf "%s#website" $home)) "about" (dict "@id" $orgID) "mainEntity" $services }}
-<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" (slice $org $web $page) | jsonify | safeJS }}</script>
+{{ $photos := slice }}
+{{ $photoURLs := slice }}
+{{ $photoRefs := slice }}
+{{ $galleryID := printf "%s#portfolio" .Permalink }}
+{{ range site.Data.projects }}{{ if .image }}
+{{ $url := .image | absURL }}
+{{ $id := printf "%s#image" $url }}
+{{ $photos = $photos | append (dict "@type" "ImageObject" "@id" $id "contentUrl" $url "url" $url "name" (index .category site.Language.Lang) "caption" (index .caption site.Language.Lang) "description" (index .alt site.Language.Lang) "width" .width "height" .height "inLanguage" site.Language.LanguageCode "isPartOf" (dict "@id" $galleryID)) }}
+{{ $photoURLs = $photoURLs | append $url }}
+{{ $photoRefs = $photoRefs | append (dict "@id" $id) }}
+{{ end }}{{ end }}
+{{ $offers := slice }}
+{{ range $services }}{{ $offers = $offers | append (dict "@type" "Offer" "itemOffered" .) }}{{ end }}
+{{ $mapURL := printf "https://www.google.com/maps/search/?%s" (querify "api" "1" "query" (printf "Ferarte, %s, Itaipava, %s, %s, %s" site.Params.streetAddress site.Params.addressLocality site.Params.addressRegion site.Params.postalCode)) }}
+{{ $org = merge $org (dict "alternateName" "Ferarte Carpintaria e Marcenaria" "image" $photoURLs "hasMap" $mapURL "hasOfferCatalog" (dict "@type" "OfferCatalog" "name" ($t.footer) "itemListElement" $offers)) }}
+{{ $web := dict "@type" "WebSite" "@id" (printf "%s#website" $home) "url" $home "name" "Ferarte" "alternateName" "Marcenaria Ferarte" "publisher" (dict "@id" $orgID) "inLanguage" (slice "pt-BR" "en" "fr") }}
+{{ $gallery := dict "@type" "ImageGallery" "@id" $galleryID "url" (printf "%s#work" .Permalink) "name" (index $t.nav 0) "inLanguage" site.Language.LanguageCode "about" (dict "@id" $orgID) "image" $photoRefs "isPartOf" (dict "@id" (printf "%s#webpage" .Permalink)) }}
+{{ $page := dict "@type" "WebPage" "@id" (printf "%s#webpage" .Permalink) "url" .Permalink "name" .Title "description" .Description "inLanguage" site.Language.LanguageCode "isPartOf" (dict "@id" (printf "%s#website" $home)) "about" (dict "@id" $orgID) "mainEntity" (dict "@id" $orgID) "hasPart" (dict "@id" $galleryID) }}
+{{ if gt (len $photoRefs) 0 }}{{ $page = merge $page (dict "primaryImageOfPage" (index $photoRefs 0)) }}{{ end }}
+{{ $graph := slice $org $web $page $gallery }}
+{{ range $photos }}{{ $graph = $graph | append . }}{{ end }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>

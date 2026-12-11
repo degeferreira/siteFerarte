@@ -66,7 +66,7 @@ Carlos Augusto: (24) 98852-5138
 Luiz Cláudio “Dedeco”: (24) 98839-7670
 Estrada União e Indústria, 13323, Petrópolis, Rio de Janeiro, Brasil, CEP 25740-360
 Instagram: @marcenariaferarte
-Site planejado: marcenariaferarte.com.br (aguardando registro e ativação)
+Site planejado: marcenariaferarte.com.br (domínio registrado; ativação em andamento)
 
 Legenda sugerida:
 Ferarte — carpintaria e marcenaria sob medida desde 1988.

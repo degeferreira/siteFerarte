@@ -2,9 +2,9 @@
 
 Domínio registrado pelo responsável. Associação no GitHub Pages configurada para `marcenariaferarte.com.br`; Hugo preparado para HTTPS na raiz, incluindo `/en/`, `/fr/`, canonical, hreflang, dados estruturados, sitemap e robots.txt.
 
-## Pendente: DNS no Registro.br
+## DNS configurado no Registro.br
 
-No painel do domínio, acessar DNS → Configurar zona DNS → modo avançado. Criar os registros abaixo sem apagar registros de email existentes. Para a raiz, o campo Nome fica vazio na interface do Registro.br (alguns provedores o representam por `@`).
+Os registros abaixo foram salvos e reabertos para conferência em 10/12/2026. A zona estava vazia. O modo avançado foi ativado e a transição inicial concluída; os servidores DNS continuam sendo os do Registro.br. Para a raiz, o campo Nome ficou vazio na interface.
 
 | Tipo | Nome | Destino |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ Não usar `/siteFerarte/` no destino CNAME. Não é necessário trocar os servid
 
 ## Finalizar
 
-1. Salvar a zona e aguardar a propagação. O GitHub informa que alterações de DNS podem levar até 24 horas.
+1. Aguardar a propagação da zona já salva. O GitHub informa que alterações de DNS podem levar até 24 horas. Na primeira consulta após o salvamento, os resolvedores públicos ainda não retornavam os registros e o GitHub ainda não havia emitido o certificado.
 2. Conferir a validação em Settings → Pages. Quando o certificado estiver emitido, ativar Enforce HTTPS.
 3. Testar https://marcenariaferarte.com.br/, /en/, /fr/, o redirecionamento de www, fontes, imagens, WhatsApps e https://marcenariaferarte.com.br/sitemap.xml.
 4. Enviar o sitemap nas propriedades do domínio no Google Search Console e no Bing Webmaster Tools. Atualizar o link do Instagram.

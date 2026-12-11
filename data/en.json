@@ -1,5 +1,5 @@
 {
-  "preview": "Preview version · Portfolio coming soon.",
+  "preview": "Website being updated · More projects will be added to the portfolio.",
   "skip": "Skip to content",
   "nav": [
     "Work",
@@ -19,7 +19,7 @@
   "workIntro": "Furniture and timber solutions that respect the architectural vision, from the drawing to the smallest detail.",
   "pending": "Selected work coming soon",
   "photo": "Space reserved for a photograph of completed work.",
-  "workNote": "We are bringing our archive together. Project photography, execution details and credits will be shared here.",
+  "workNote": "A selection of work shared on Ferarte’s Instagram. Select a photo to enlarge it.",
   "craftTitle": "From design<br>to execution.",
   "craftIntro": "We collaborate with architects, designers and builders to bring bespoke projects to life. Practical expertise meets a sensitivity to form.",
   "craftItems": [
@@ -60,5 +60,6 @@
   "addressLabel": "Address",
   "countryLabel": "Brazil",
   "whatsappDedeco": "Chat with Dedeco",
-  "whatsappCarlos": "Chat with Carlos Augusto"
+  "whatsappCarlos": "Chat with Carlos Augusto",
+  "projectSource": "View Instagram post"
 }

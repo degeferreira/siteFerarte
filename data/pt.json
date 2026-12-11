@@ -1,5 +1,5 @@
 {
-  "preview": "Versão em preparação · Portfólio será atualizado em breve.",
+  "preview": "Site em atualização · Novos trabalhos serão adicionados ao portfólio.",
   "skip": "Ir para o conteúdo",
   "nav": [
     "Trabalhos",
@@ -19,7 +19,7 @@
   "workIntro": "Mobiliário e soluções em madeira que respeitam a concepção arquitetônica, do desenho ao detalhe.",
   "pending": "Seleção de trabalhos em preparação",
   "photo": "Espaço reservado para fotografia de trabalho realizado.",
-  "workNote": "Estamos organizando nosso acervo. As fotografias, os detalhes de execução e os créditos dos projetos serão apresentados aqui.",
+  "workNote": "Uma seleção de trabalhos publicados no Instagram da Ferarte. Clique nas fotos para ampliar.",
   "craftTitle": "Do desenho<br>à execução.",
   "craftIntro": "Trabalhamos em colaboração com arquitetos, designers e construtoras para materializar projetos sob medida. O domínio do fazer encontra a atenção à forma.",
   "craftItems": [
@@ -60,5 +60,6 @@
   "addressLabel": "Endereço",
   "countryLabel": "Brasil",
   "whatsappDedeco": "Falar com Dedeco",
-  "whatsappCarlos": "Falar com Carlos Augusto"
+  "whatsappCarlos": "Falar com Carlos Augusto",
+  "projectSource": "Ver publicação no Instagram"
 }

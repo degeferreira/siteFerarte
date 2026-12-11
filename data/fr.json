@@ -1,5 +1,5 @@
 {
-  "preview": "Version en préparation · Le portfolio sera bientôt disponible.",
+  "preview": "Site en cours de mise à jour · De nouvelles réalisations enrichiront le portfolio.",
   "skip": "Aller au contenu",
   "nav": [
     "Réalisations",
@@ -19,7 +19,7 @@
   "workIntro": "Du mobilier et des solutions en bois qui respectent la conception architecturale, du dessin au moindre détail.",
   "pending": "Sélection de réalisations en préparation",
   "photo": "Emplacement réservé à une photographie de réalisation.",
-  "workNote": "Nous préparons notre sélection de projets. Photographies, détails de réalisation et crédits seront présentés ici.",
+  "workNote": "Une sélection de réalisations publiées sur l’Instagram de Ferarte. Cliquez sur une photo pour l’agrandir.",
   "craftTitle": "Du dessin<br>à la réalisation.",
   "craftIntro": "Nous collaborons avec des architectes, des designers et des entreprises de construction pour réaliser des projets sur mesure. Le savoir-faire technique rencontre le sens des formes.",
   "craftItems": [
@@ -60,5 +60,6 @@
   "addressLabel": "Adresse",
   "countryLabel": "Brésil",
   "whatsappDedeco": "Contacter Dedeco",
-  "whatsappCarlos": "Contacter Carlos Augusto"
+  "whatsappCarlos": "Contacter Carlos Augusto",
+  "projectSource": "Voir la publication Instagram"
 }

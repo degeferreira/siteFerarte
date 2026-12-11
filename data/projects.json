@@ -1,59 +1,134 @@
 [
   {
     "category": {
-      "pt": "Mobiliário",
-      "en": "Furniture",
-      "fr": "Mobilier"
+      "pt": "Painel e estante",
+      "en": "Wall unit and shelving",
+      "fr": "Meuble mural et étagères"
     },
-    "image": "",
+    "image": "images/projects/painel-estante.jpg",
+    "width": 480,
+    "height": 640,
     "alt": {
-      "pt": "",
-      "en": "",
-      "fr": ""
+      "pt": "Painel de madeira com nichos abertos e armário inferior ripado.",
+      "en": "Wood wall unit with open shelves and a slatted lower cabinet.",
+      "fr": "Meuble mural en bois avec étagères ouvertes et rangement bas à lattes."
     },
     "caption": {
-      "pt": "",
-      "en": "",
-      "fr": ""
+      "pt": "Painel de madeira com nichos abertos e armário inferior ripado.",
+      "en": "Wood wall unit with open shelves and a slatted lower cabinet.",
+      "fr": "Meuble mural en bois avec étagères ouvertes et rangement bas à lattes."
     },
-    "credit": ""
+    "credit": "",
+    "source": "https://www.instagram.com/carpintaria.ferarte/p/DfClFjUoO22/"
   },
   {
     "category": {
-      "pt": "Escadas",
-      "en": "Stairs",
-      "fr": "Escaliers"
+      "pt": "Painéis venezianados",
+      "en": "Louvred panels",
+      "fr": "Panneaux à persiennes"
     },
-    "image": "",
+    "image": "images/projects/paineis-venezianados.jpg",
+    "width": 640,
+    "height": 640,
     "alt": {
-      "pt": "",
-      "en": "",
-      "fr": ""
+      "pt": "Painéis venezianados de madeira junto à escada e à iluminação natural.",
+      "en": "Wooden louvred panels beside a staircase and natural light.",
+      "fr": "Panneaux à persiennes en bois près d’un escalier et d’une source de lumière naturelle."
     },
     "caption": {
-      "pt": "",
-      "en": "",
-      "fr": ""
+      "pt": "Painéis venezianados de madeira junto à escada e à iluminação natural.",
+      "en": "Wooden louvred panels beside a staircase and natural light.",
+      "fr": "Panneaux à persiennes en bois près d’un escalier et d’une source de lumière naturelle."
     },
-    "credit": ""
+    "credit": "",
+    "source": "https://www.instagram.com/carpintaria.ferarte/p/DIhCbU_vBHA/"
   },
   {
     "category": {
-      "pt": "Esquadrias",
-      "en": "Doors & windows",
-      "fr": "Portes et fenêtres"
+      "pt": "Bancos para área comercial",
+      "en": "Commercial seating",
+      "fr": "Banquettes pour espace commercial"
     },
-    "image": "",
+    "image": "images/projects/bancos-area-comercial.jpg",
+    "width": 480,
+    "height": 640,
     "alt": {
-      "pt": "",
-      "en": "",
-      "fr": ""
+      "pt": "Bancos com desenho curvo e elementos de madeira em área de convivência.",
+      "en": "Curved seating with wood elements in a shared space.",
+      "fr": "Banquettes courbes avec éléments en bois dans un espace de convivialité."
     },
     "caption": {
-      "pt": "",
-      "en": "",
-      "fr": ""
+      "pt": "Bancos com desenho curvo e elementos de madeira em área de convivência.",
+      "en": "Curved seating with wood elements in a shared space.",
+      "fr": "Banquettes courbes avec éléments en bois dans un espace de convivialité."
     },
-    "credit": ""
+    "credit": "",
+    "source": "https://www.instagram.com/carpintaria.ferarte/p/DfClRpgIAug/"
+  },
+  {
+    "category": {
+      "pt": "Beliches sob medida",
+      "en": "Bespoke bunk beds",
+      "fr": "Lits superposés sur mesure"
+    },
+    "image": "images/projects/beliches-sob-medida.jpg",
+    "width": 640,
+    "height": 478,
+    "alt": {
+      "pt": "Beliches com acabamento branco, escada central e guarda-corpos de madeira.",
+      "en": "White-finished bunk beds with a central ladder and wooden guardrails.",
+      "fr": "Lits superposés blancs avec échelle centrale et garde-corps en bois."
+    },
+    "caption": {
+      "pt": "Beliches com acabamento branco, escada central e guarda-corpos de madeira.",
+      "en": "White-finished bunk beds with a central ladder and wooden guardrails.",
+      "fr": "Lits superposés blancs avec échelle centrale et garde-corps en bois."
+    },
+    "credit": "",
+    "source": "https://www.instagram.com/carpintaria.ferarte/p/DfClHrxhGz-/"
+  },
+  {
+    "category": {
+      "pt": "Marcenaria para área gourmet",
+      "en": "Outdoor kitchen cabinetry",
+      "fr": "Menuiserie pour cuisine extérieure"
+    },
+    "image": "images/projects/marcenaria-area-gourmet.jpg",
+    "width": 640,
+    "height": 640,
+    "alt": {
+      "pt": "Armários com frentes ripadas de madeira sob a bancada da área de preparo.",
+      "en": "Cabinets with slatted wood fronts beneath a food preparation counter.",
+      "fr": "Placards à façades en lattes de bois sous un plan de préparation."
+    },
+    "caption": {
+      "pt": "Armários com frentes ripadas de madeira sob a bancada da área de preparo.",
+      "en": "Cabinets with slatted wood fronts beneath a food preparation counter.",
+      "fr": "Placards à façades en lattes de bois sous un plan de préparation."
+    },
+    "credit": "",
+    "source": "https://www.instagram.com/carpintaria.ferarte/p/DEHxFPNueyQ/"
+  },
+  {
+    "category": {
+      "pt": "Portão de madeira",
+      "en": "Wooden gate",
+      "fr": "Portail en bois"
+    },
+    "image": "images/projects/portao-madeira.jpg",
+    "width": 640,
+    "height": 640,
+    "alt": {
+      "pt": "Portão branco de duas folhas com travessas diagonais e passagem lateral.",
+      "en": "White double-leaf gate with diagonal braces and an adjacent pedestrian gate.",
+      "fr": "Portail blanc à deux vantaux avec traverses diagonales et portillon latéral."
+    },
+    "caption": {
+      "pt": "Portão branco de duas folhas com travessas diagonais e passagem lateral.",
+      "en": "White double-leaf gate with diagonal braces and an adjacent pedestrian gate.",
+      "fr": "Portail blanc à deux vantaux avec traverses diagonales et portillon latéral."
+    },
+    "credit": "",
+    "source": "https://www.instagram.com/carpintaria.ferarte/p/DMQD0GGMdKM/"
   }
 ]

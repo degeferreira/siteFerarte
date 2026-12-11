@@ -32,7 +32,7 @@ As plataformas podem recortar imagens de maneiras diferentes: confira a prévia 
 ## Uso
 
 1. Use a assinatura completa com no mínimo 320 px de largura efetiva. Abaixo disso, prefira o símbolo (mínimo 32 px).
-2. Preserve ao menos ¼ da largura do símbolo como espaço livre ao redor da marca. Os arquivos vetoriais incluem respiro.
+2. Nas aplicações gerais, preserve ao menos ¼ da largura do símbolo como espaço livre. O avatar usa uma composição específica para o recorte circular: símbolo maior, centralizado e sem margens duplicadas.
 3. Redimensione proporcionalmente. Não gire, estique, reorganize ou mude os degraus do símbolo.
 4. Não aplique gradientes, sombras, contornos, dourado ou verdes saturados.
 5. A assinatura permanece em português mesmo em comunicações em inglês.

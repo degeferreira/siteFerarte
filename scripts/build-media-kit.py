@@ -83,8 +83,14 @@ for scheme,fg,bg in [('escuro',COLORS['marfim'],COLORS['mata']),('claro',COLORS[
         r=el('svg',{'viewBox':f'0 0 {w} {h}','width':str(w),'height':str(h),'role':'img','aria-label':'Ferarte — Carpintaria & Marcenaria'})
         r.append(el('rect',{'width':str(w),'height':str(h),'fill':bg}))
         if name=='avatar':
-            # Symbol fully inside the safe circular crop, including its protection area.
-            width=580;place(r,'simbolo',fg,(w-width)/2,(h-width*79.2/119.35)/2,width)
+            # Use visible path bounds: do not compound the SVG's built-in margins.
+            # The mark occupies 76% of the diameter, safely inside a circle.
+            width=820
+            item=mark('simbolo',fg)
+            item.set('viewBox','66 211.089844 79.351562 39.117187')
+            item.set('x',str((w-width)/2));item.set('y',str((h-width*39.117187/79.351562)/2))
+            item.set('width',str(width));item.set('height',str(width*39.117187/79.351562))
+            r.append(item)
         elif name=='capa-linkedin':
             # Place to the right to avoid the common profile-photo overlap at left.
             width=760;place(r,'assinatura',fg,w-width-120,(h-width*103/338)/2,width)
@@ -132,7 +138,7 @@ As plataformas podem recortar imagens de maneiras diferentes: confira a prévia 
 ## Uso
 
 1. Use a assinatura completa com no mínimo 320 px de largura efetiva. Abaixo disso, prefira o símbolo (mínimo 32 px).
-2. Preserve ao menos ¼ da largura do símbolo como espaço livre ao redor da marca. Os arquivos vetoriais incluem respiro.
+2. Nas aplicações gerais, preserve ao menos ¼ da largura do símbolo como espaço livre. O avatar usa uma composição específica para o recorte circular: símbolo maior, centralizado e sem margens duplicadas.
 3. Redimensione proporcionalmente. Não gire, estique, reorganize ou mude os degraus do símbolo.
 4. Não aplique gradientes, sombras, contornos, dourado ou verdes saturados.
 5. A assinatura permanece em português mesmo em comunicações em inglês.

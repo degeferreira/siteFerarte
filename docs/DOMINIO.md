@@ -1,14 +1,29 @@
-# Domínio planejado: marcenariaferarte.com.br
+# marcenariaferarte.com.br
 
-O domínio ainda será registrado. O site permanece em https://degeferreira.github.io/siteFerarte/ até que o DNS e o HTTPS estejam prontos. As artes e os cartões já usam o endereço futuro: não distribuir impressos com a expectativa de acesso funcional antes de ativá-lo.
+Domínio registrado pelo responsável. Associação no GitHub Pages configurada para `marcenariaferarte.com.br`; Hugo preparado para HTTPS na raiz, incluindo `/en/`, `/fr/`, canonical, hreflang, dados estruturados, sitemap e robots.txt.
 
-1. Registrar o domínio.
-2. Verificar a propriedade do domínio na conta GitHub com o TXT indicado pelo próprio GitHub. Essa verificação usa um valor individual, não deve ser inventado.
-3. Em Settings → Pages do repositório, definir o Custom domain como `marcenariaferarte.com.br`. Depois configurar os registros do domínio raiz no DNS segundo a documentação atual do GitHub Pages. Se desejar `www`, criar CNAME `www` para `degeferreira.github.io` (sem `/siteFerarte`). Aguardar validação de DNS e certificado; ativar Enforce HTTPS quando disponível.
-4. Atualizar `baseURL` em `hugo.toml` para `https://marcenariaferarte.com.br/` (há um arquivo de referência `config/domain.toml`). O workflow já obtém a URL pelo Configure Pages; o endereço local deve acompanhar a configuração para canonicals e testes coerentes.
-5. Publicar novamente e testar `/`, `/en/`, `/fr/`, imagens, CSS, fontes, WhatsApps, canonical, hreflang, JSON-LD e sitemap no domínio. Preparar robots.txt na raiz, agora controlada por este projeto.
-6. Cadastrar o domínio no Search Console e Bing Webmaster Tools e enviar o novo sitemap. Atualizar o link do Instagram para o domínio quando estiver funcionando.
+## Pendente: DNS no Registro.br
 
-Não foi ativado Custom domain nem adicionado CNAME antecipadamente, para preservar o acesso atual.
+No painel do domínio, acessar DNS → Configurar zona DNS → modo avançado. Criar os registros abaixo sem apagar registros de email existentes. Para a raiz, o campo Nome fica vazio na interface do Registro.br (alguns provedores o representam por `@`).
+
+| Tipo | Nome | Destino |
+| --- | --- | --- |
+| A | raiz | 185.199.108.153 |
+| A | raiz | 185.199.109.153 |
+| A | raiz | 185.199.110.153 |
+| A | raiz | 185.199.111.153 |
+| CNAME | www | degeferreira.github.io |
+
+Não usar `/siteFerarte/` no destino CNAME. Não é necessário trocar os servidores DNS para usar o GitHub Pages. Caso a zona já tenha registros A/AAAA para outro site, substituir apenas os conflitos deste domínio. Não criar wildcard.
+
+## Finalizar
+
+1. Salvar a zona e aguardar a propagação. O GitHub informa que alterações de DNS podem levar até 24 horas.
+2. Conferir a validação em Settings → Pages. Quando o certificado estiver emitido, ativar Enforce HTTPS.
+3. Testar https://marcenariaferarte.com.br/, /en/, /fr/, o redirecionamento de www, fontes, imagens, WhatsApps e https://marcenariaferarte.com.br/sitemap.xml.
+4. Enviar o sitemap nas propriedades do domínio no Google Search Console e no Bing Webmaster Tools. Atualizar o link do Instagram.
+5. Para proteger a associação, verificar o domínio nas configurações da conta GitHub com o TXT individual gerado pelo próprio GitHub.
+
+O workflow usa Configure Pages para obter a URL de publicação. Em publicação por GitHub Actions, o arquivo CNAME não é necessário. O HTTPS só pode ser confirmado depois que DNS e certificado estiverem prontos.
 
 Documentação: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site

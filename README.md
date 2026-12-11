@@ -50,7 +50,7 @@ Após preencher e revisar fotografias, biografias, traduções e contatos, alter
 
 Repositório: https://github.com/degeferreira/siteFerarte
 
-Endereço: https://degeferreira.github.io/siteFerarte/
+Domínio: https://marcenariaferarte.com.br/ (DNS e certificado pendentes na ativação; ver `docs/DOMINIO.md`).
 
 Em **Settings → Pages → Build and deployment → Source**, escolha **GitHub Actions**. O workflow `.github/workflows/hugo.yaml` publica a cada push em `main` e permite execução manual. Nenhum segredo adicional é necessário. Preserve `baseURL` e use os helpers de URL do Hugo para manter os caminhos de recursos corretos.
 

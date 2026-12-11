@@ -8,9 +8,9 @@ O JSON-LD descreve Organization, WebSite, WebPage e os serviços com área de at
 
 ## Sitemap e GitHub Pages
 
-Enviar `https://degeferreira.github.io/siteFerarte/sitemap.xml` ao Google Search Console e ao Bing Webmaster Tools, após verificar a propriedade por URL prefixada. O sitemap lista diretamente as três páginas canônicas. Não há datas artificiais de atualização.
+Enviar `https://marcenariaferarte.com.br/sitemap.xml` ao Google Search Console e ao Bing Webmaster Tools, após verificar a propriedade por URL prefixada. O sitemap lista diretamente as três páginas canônicas. Não há datas artificiais de atualização.
 
-O arquivo gerado em `/siteFerarte/robots.txt` permite rastreamento e referencia o sitemap, mas robôs consultam **a raiz do host**, `https://degeferreira.github.io/robots.txt`. Uma política nesse endereço exige o repositório do site raiz `degeferreira.github.io`, fora deste projeto. O robots.txt do subdiretório não controla o host. Nenhum bloqueio adicional foi colocado no HTML.
+O arquivo `/robots.txt` agora é servido na raiz do domínio próprio e referencia o sitemap. Antes, no domínio compartilhado do GitHub Pages, o arquivo em `/siteFerarte/robots.txt` não controlava os robôs do host.
 
 ## Próximos dados que mais ajudam a captar projetos
 
